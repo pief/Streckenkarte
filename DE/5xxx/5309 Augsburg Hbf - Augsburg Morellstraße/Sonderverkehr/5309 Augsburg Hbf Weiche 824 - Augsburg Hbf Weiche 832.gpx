@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 61 filtered ascend = 0 plain-ascend = 0 cost=61 energy=0.0kwh time=5s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>5309 Augsburg Hbf Weiche 824 - Augsburg Hbf Weiche 832</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/48.35918/10.89167/standard&amp;lonlats=10.891631,48.359175;10.89199,48.358688">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="48.359174" lon="10.89163"><ele>489.75</ele></trkpt>
+   <trkpt lat="48.359172" lon="10.891633"><ele>489.75</ele></trkpt>
+   <trkpt lat="48.358989" lon="10.891788"><ele>490</ele></trkpt>
+   <trkpt lat="48.358687" lon="10.891986"><ele>490</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
