@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 106 filtered ascend = 0 plain-ascend = 0 cost=212 energy=0.0kwh time=8s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Wendeschleife Friedrich-Ludwig-Jahn-Sportpark Weiche 134 - Friedrich-Ludwig-Jahn-Sportpark (Steig Schleife-Nord)</name>
+  <link href="https://brouter.damsy.net/latest/#map=18/52.54137/13.40726/standard&amp;lonlats=13.407755,52.541584;13.406281,52.541402&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.541575" lon="13.407749"><ele>50.5</ele></trkpt>
+   <trkpt lat="52.541616" lon="13.407573"><ele>50.75</ele></trkpt>
+   <trkpt lat="52.541618" lon="13.40749"><ele>50.75</ele></trkpt>
+   <trkpt lat="52.541612" lon="13.407424"><ele>50.75</ele></trkpt>
+   <trkpt lat="52.541608" lon="13.407376"><ele>50.75</ele></trkpt>
+   <trkpt lat="52.541402" lon="13.406283"><ele>50</ele></trkpt>
+   <trkpt lat="52.541401" lon="13.40628"><ele>49.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
