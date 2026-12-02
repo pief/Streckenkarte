@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 43 filtered ascend = 0 plain-ascend = 0 cost=88 energy=0.0kwh time=4s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Abzweig Schönhauser Allee/Bornholmer Straße Weiche 030 - Abzweig Schönhauser Allee/Bornholmer Straße Weiche 599</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/52.55377/13.41373/standard&amp;lonlats=13.414451,52.553981;13.413979,52.553793&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.553979" lon="13.414456"><ele>50</ele></trkpt>
+   <trkpt lat="52.553946" lon="13.414431"><ele>50</ele></trkpt>
+   <trkpt lat="52.553889" lon="13.414392"><ele>50</ele></trkpt>
+   <trkpt lat="52.553878" lon="13.414382"><ele>50</ele></trkpt>
+   <trkpt lat="52.553853" lon="13.41436"><ele>50</ele></trkpt>
+   <trkpt lat="52.553817" lon="13.414272"><ele>50</ele></trkpt>
+   <trkpt lat="52.553802" lon="13.414223"><ele>50</ele></trkpt>
+   <trkpt lat="52.553798" lon="13.414174"><ele>50</ele></trkpt>
+   <trkpt lat="52.553793" lon="13.413981"><ele>50</ele></trkpt>
+   <trkpt lat="52.553793" lon="13.413979"><ele>49</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 77 filtered ascend = 0 plain-ascend = 0 cost=154 energy=0.0kwh time=6s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Pankow Kirche (Steig Südwest) - Dreieck Pankow Kirche Weiche 033</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/52.57062/13.40940/standard&amp;lonlats=13.408522,52.570405;13.409544,52.570695&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.570405" lon="13.40852"><ele>43.75</ele></trkpt>
+   <trkpt lat="52.570591" lon="13.409268"><ele>43.75</ele></trkpt>
+   <trkpt lat="52.570694" lon="13.409543"><ele>44</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
