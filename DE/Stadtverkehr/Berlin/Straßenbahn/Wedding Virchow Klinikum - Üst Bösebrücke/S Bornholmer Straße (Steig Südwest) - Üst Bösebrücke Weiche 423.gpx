@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 52 filtered ascend = 0 plain-ascend = -1 cost=104 energy=0.0kwh time=4s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>S Bornholmer Straße (Steig Südwest) - Üst Bösebrücke Weiche 423</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/52.55494/13.39739/standard&amp;lonlats=13.396251,52.554829;13.396996,52.554773&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.554831" lon="13.396251"><ele>52</ele></trkpt>
+   <trkpt lat="52.554829" lon="13.396283"><ele>52.25</ele></trkpt>
+   <trkpt lat="52.554819" lon="13.396412"><ele>52.5</ele></trkpt>
+   <trkpt lat="52.554774" lon="13.396993"><ele>52.75</ele></trkpt>
+   <trkpt lat="52.554773" lon="13.396996"><ele>50.25</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

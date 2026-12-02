@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 63 filtered ascend = 0 plain-ascend = 0 cost=126 energy=0.0kwh time=5s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Björnsonstraße Weiche 773 - Björnsonstraße (Steig Süd)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/52.55430/13.40379/standard&amp;lonlats=13.403026,52.5544;13.403924,52.554344&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.554399" lon="13.403025"><ele>48.25</ele></trkpt>
+   <trkpt lat="52.554399" lon="13.403026"><ele>48.5</ele></trkpt>
+   <trkpt lat="52.554345" lon="13.403899"><ele>48</ele></trkpt>
+   <trkpt lat="52.554343" lon="13.403923"><ele>48</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
