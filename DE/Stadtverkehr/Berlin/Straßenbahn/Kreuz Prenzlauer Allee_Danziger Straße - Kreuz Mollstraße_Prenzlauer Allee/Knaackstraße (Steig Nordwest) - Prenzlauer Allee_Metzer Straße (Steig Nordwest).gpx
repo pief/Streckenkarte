@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 256 filtered ascend = 0 plain-ascend = 0 cost=512 energy=0.0kwh time=20s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Knaackstraße (Steig Nordwest) - Prenzlauer Allee/Metzer Straße (Steig Nordwest)</name>
+  <link href="https://brouter.damsy.net/latest/#map=18/52.53117/13.42032/standard&amp;lonlats=13.420523,52.532973;13.419196,52.530831&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.532971" lon="13.420525"><ele>51</ele></trkpt>
+   <trkpt lat="52.532883" lon="13.420472"><ele>51</ele></trkpt>
+   <trkpt lat="52.532156" lon="13.420042"><ele>51</ele></trkpt>
+   <trkpt lat="52.531856" lon="13.419865"><ele>51</ele></trkpt>
+   <trkpt lat="52.531781" lon="13.419821"><ele>51</ele></trkpt>
+   <trkpt lat="52.531683" lon="13.419763"><ele>51</ele></trkpt>
+   <trkpt lat="52.531224" lon="13.419482"><ele>50</ele></trkpt>
+   <trkpt lat="52.530966" lon="13.419305"><ele>50</ele></trkpt>
+   <trkpt lat="52.53083" lon="13.4192"><ele>50</ele></trkpt>
+   <trkpt lat="52.530828" lon="13.419199"><ele>49.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

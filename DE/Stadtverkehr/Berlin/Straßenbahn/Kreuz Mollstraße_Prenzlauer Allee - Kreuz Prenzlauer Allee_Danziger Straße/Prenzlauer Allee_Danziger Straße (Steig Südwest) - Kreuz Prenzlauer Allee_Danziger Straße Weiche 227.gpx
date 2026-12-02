@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 16 filtered ascend = 0 plain-ascend = 0 cost=32 energy=0.0kwh time=1s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Prenzlauer Allee/Danziger Straße (Steig Südwest) - Kreuz Prenzlauer Allee/Danziger Straße Weiche 227</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/52.53889/13.42336/standard&amp;lonlats=13.423988,52.538751;13.424066,52.538883&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.538749" lon="13.423988"><ele>53</ele></trkpt>
+   <trkpt lat="52.538753" lon="13.42399"><ele>53</ele></trkpt>
+   <trkpt lat="52.538844" lon="13.424043"><ele>53</ele></trkpt>
+   <trkpt lat="52.538881" lon="13.424066"><ele>53</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
