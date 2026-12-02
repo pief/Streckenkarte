@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 50 filtered ascend = 0 plain-ascend = 0 cost=100 energy=0.0kwh time=4s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Björnsonstraße Weiche 273 - Dreieck Björnsonstraße Weiche 774</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/52.55471/13.40312/standard&amp;lonlats=13.403029,52.554424;13.402614,52.554601;13.402587,52.554706&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.554424" lon="13.403029"><ele>48.75</ele></trkpt>
+   <trkpt lat="52.554425" lon="13.403028"><ele>48.75</ele></trkpt>
+   <trkpt lat="52.554449" lon="13.40284"><ele>48</ele></trkpt>
+   <trkpt lat="52.554459" lon="13.402792"><ele>48</ele></trkpt>
+   <trkpt lat="52.554491" lon="13.402719"><ele>48.25</ele></trkpt>
+   <trkpt lat="52.554514" lon="13.402683"><ele>48.25</ele></trkpt>
+   <trkpt lat="52.554558" lon="13.402633"><ele>48.5</ele></trkpt>
+   <trkpt lat="52.5546" lon="13.402611"><ele>48.25</ele></trkpt>
+   <trkpt lat="52.554618" lon="13.402603"><ele>48.25</ele></trkpt>
+   <trkpt lat="52.554654" lon="13.402592"><ele>48.25</ele></trkpt>
+   <trkpt lat="52.554703" lon="13.402588"><ele>48.25</ele></trkpt>
+   <trkpt lat="52.554704" lon="13.402588"><ele>47</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
