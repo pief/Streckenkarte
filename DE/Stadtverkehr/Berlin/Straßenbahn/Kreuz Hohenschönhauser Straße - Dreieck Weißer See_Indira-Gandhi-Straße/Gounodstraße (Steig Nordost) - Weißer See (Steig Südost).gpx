@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 327 filtered ascend = 0 plain-ascend = -1 cost=654 energy=0.0kwh time=26s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Gounodstraße (Steig Nordost) - Weißer See (Steig Südost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=18/52.55121/13.46617/standard&amp;lonlats=13.46706,52.548727;13.465861,52.551567&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.548727" lon="13.467065"><ele>53</ele></trkpt>
+   <trkpt lat="52.548789" lon="13.467041"><ele>53</ele></trkpt>
+   <trkpt lat="52.549532" lon="13.466769"><ele>52.75</ele></trkpt>
+   <trkpt lat="52.550001" lon="13.466596"><ele>51.75</ele></trkpt>
+   <trkpt lat="52.550516" lon="13.466448"><ele>52</ele></trkpt>
+   <trkpt lat="52.550629" lon="13.466416"><ele>52</ele></trkpt>
+   <trkpt lat="52.550777" lon="13.466374"><ele>52</ele></trkpt>
+   <trkpt lat="52.550921" lon="13.466321"><ele>52</ele></trkpt>
+   <trkpt lat="52.551051" lon="13.466255"><ele>52</ele></trkpt>
+   <trkpt lat="52.551128" lon="13.466205"><ele>52</ele></trkpt>
+   <trkpt lat="52.551567" lon="13.465864"><ele>51</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
