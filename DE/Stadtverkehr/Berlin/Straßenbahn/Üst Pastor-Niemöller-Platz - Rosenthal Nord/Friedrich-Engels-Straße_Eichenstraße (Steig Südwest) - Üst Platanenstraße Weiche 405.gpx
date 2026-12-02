@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 144 filtered ascend = 0 plain-ascend = 0 cost=288 energy=0.0kwh time=12s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Friedrich-Engels-Straße/Eichenstraße (Steig Südwest) - Üst Platanenstraße Weiche 405</name>
+  <link href="https://brouter.damsy.net/latest/#map=18/52.58399/13.38991/standard&amp;lonlats=13.390373,52.584856;13.391105,52.583668&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.584854" lon="13.390368"><ele>43.75</ele></trkpt>
+   <trkpt lat="52.584466" lon="13.390585"><ele>43.75</ele></trkpt>
+   <trkpt lat="52.584359" lon="13.390644"><ele>44</ele></trkpt>
+   <trkpt lat="52.584303" lon="13.390678"><ele>44</ele></trkpt>
+   <trkpt lat="52.58397" lon="13.390879"><ele>44</ele></trkpt>
+   <trkpt lat="52.583848" lon="13.390964"><ele>44</ele></trkpt>
+   <trkpt lat="52.58379" lon="13.39101"><ele>44</ele></trkpt>
+   <trkpt lat="52.583788" lon="13.391012"><ele>44</ele></trkpt>
+   <trkpt lat="52.58367" lon="13.391104"><ele>44</ele></trkpt>
+   <trkpt lat="52.583668" lon="13.391105"><ele>44</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

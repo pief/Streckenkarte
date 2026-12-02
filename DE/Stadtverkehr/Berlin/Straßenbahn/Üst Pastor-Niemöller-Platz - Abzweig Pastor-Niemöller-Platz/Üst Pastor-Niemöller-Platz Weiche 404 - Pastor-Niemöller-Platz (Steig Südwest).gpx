@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 85 filtered ascend = 0 plain-ascend = 0 cost=170 energy=0.0kwh time=7s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Üst Pastor-Niemöller-Platz Weiche 404 - Pastor-Niemöller-Platz (Steig Südwest)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/52.58028/13.39660/standard&amp;lonlats=13.396142,52.58054;13.397133,52.580099&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.580539" lon="13.396141"><ele>44.75</ele></trkpt>
+   <trkpt lat="52.580539" lon="13.396143"><ele>45</ele></trkpt>
+   <trkpt lat="52.580507" lon="13.396225"><ele>45</ele></trkpt>
+   <trkpt lat="52.580098" lon="13.397132"><ele>44.25</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
