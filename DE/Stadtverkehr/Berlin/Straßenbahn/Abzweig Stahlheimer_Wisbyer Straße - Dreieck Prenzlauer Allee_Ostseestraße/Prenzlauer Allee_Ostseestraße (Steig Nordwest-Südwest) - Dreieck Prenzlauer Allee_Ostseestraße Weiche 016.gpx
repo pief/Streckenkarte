@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 13 filtered ascend = 0 plain-ascend = 0 cost=26 energy=0.0kwh time=1s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Prenzlauer Allee/Ostseestraße (Steig Nordwest-Südwest) - Dreieck Prenzlauer Allee/Ostseestraße Weiche 016</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/52.55132/13.42988/standard&amp;lonlats=13.429471,52.551426;13.429642,52.551362&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.551426" lon="13.429471"><ele>51</ele></trkpt>
+   <trkpt lat="52.551411" lon="13.429512"><ele>51</ele></trkpt>
+   <trkpt lat="52.551361" lon="13.429641"><ele>51</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

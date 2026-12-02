@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 360 filtered ascend = 0 plain-ascend = -2 cost=720 energy=0.0kwh time=29s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Humannplatz (Steig Südost) - Stahlheimer/Wisbyer Straße (Steig Südwest)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/52.55211/13.42446/standard&amp;lonlats=13.421429,52.54945;13.424353,52.552142&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.54945" lon="13.421427"><ele>53</ele></trkpt>
+   <trkpt lat="52.549956" lon="13.421971"><ele>53</ele></trkpt>
+   <trkpt lat="52.550059" lon="13.422081"><ele>53</ele></trkpt>
+   <trkpt lat="52.550117" lon="13.422143"><ele>53</ele></trkpt>
+   <trkpt lat="52.55048" lon="13.422542"><ele>52</ele></trkpt>
+   <trkpt lat="52.551121" lon="13.423238"><ele>51</ele></trkpt>
+   <trkpt lat="52.551434" lon="13.423582"><ele>51</ele></trkpt>
+   <trkpt lat="52.552139" lon="13.424357"><ele>50</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

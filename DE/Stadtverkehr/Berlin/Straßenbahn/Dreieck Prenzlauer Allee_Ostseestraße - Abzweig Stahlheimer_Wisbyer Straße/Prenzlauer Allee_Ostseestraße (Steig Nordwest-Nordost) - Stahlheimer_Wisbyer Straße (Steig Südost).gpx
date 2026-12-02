@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 258 filtered ascend = 0 plain-ascend = 0 cost=516 energy=0.0kwh time=21s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Prenzlauer Allee/Ostseestraße (Steig Nordwest-Nordost) - Stahlheimer/Wisbyer Straße (Steig Südost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=18/52.55255/13.42651/standard&amp;lonlats=13.428885,52.551691;13.425426,52.552567&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.551691" lon="13.428885"><ele>50.75</ele></trkpt>
+   <trkpt lat="52.551747" lon="13.428746"><ele>51</ele></trkpt>
+   <trkpt lat="52.551772" lon="13.428682"><ele>51</ele></trkpt>
+   <trkpt lat="52.552218" lon="13.427544"><ele>51</ele></trkpt>
+   <trkpt lat="52.552273" lon="13.427378"><ele>50.75</ele></trkpt>
+   <trkpt lat="52.552316" lon="13.427233"><ele>50.5</ele></trkpt>
+   <trkpt lat="52.552351" lon="13.427084"><ele>50.25</ele></trkpt>
+   <trkpt lat="52.552393" lon="13.426882"><ele>50</ele></trkpt>
+   <trkpt lat="52.552428" lon="13.426657"><ele>50</ele></trkpt>
+   <trkpt lat="52.552565" lon="13.425432"><ele>50</ele></trkpt>
+   <trkpt lat="52.552565" lon="13.425425"><ele>50</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

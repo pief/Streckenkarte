@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 111 filtered ascend = 1 plain-ascend = 0 cost=222 energy=0.0kwh time=9s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Prenzlauer Allee/Ostseestraße Weiche 016 - Dreieck Prenzlauer Allee/Ostseestraße Weiche 527</name>
+  <link href="https://brouter.damsy.net/latest/#map=18/52.55136/13.43055/standard&amp;lonlats=13.429642,52.551362;13.430361,52.55194&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.551361" lon="13.429641"><ele>51</ele></trkpt>
+   <trkpt lat="52.55136" lon="13.429644"><ele>51</ele></trkpt>
+   <trkpt lat="52.551323" lon="13.42976"><ele>51</ele></trkpt>
+   <trkpt lat="52.551302" lon="13.429867"><ele>51</ele></trkpt>
+   <trkpt lat="52.551302" lon="13.429878"><ele>51</ele></trkpt>
+   <trkpt lat="52.551301" lon="13.429893"><ele>51</ele></trkpt>
+   <trkpt lat="52.551301" lon="13.42994"><ele>51</ele></trkpt>
+   <trkpt lat="52.551307" lon="13.430032"><ele>51</ele></trkpt>
+   <trkpt lat="52.55132" lon="13.430092"><ele>51</ele></trkpt>
+   <trkpt lat="52.551344" lon="13.430159"><ele>51.25</ele></trkpt>
+   <trkpt lat="52.551372" lon="13.430217"><ele>51.5</ele></trkpt>
+   <trkpt lat="52.551398" lon="13.430261"><ele>51.75</ele></trkpt>
+   <trkpt lat="52.551478" lon="13.430333"><ele>52</ele></trkpt>
+   <trkpt lat="52.551538" lon="13.430368"><ele>52</ele></trkpt>
+   <trkpt lat="52.551632" lon="13.430397"><ele>52</ele></trkpt>
+   <trkpt lat="52.551728" lon="13.430403"><ele>52</ele></trkpt>
+   <trkpt lat="52.551939" lon="13.430362"><ele>52</ele></trkpt>
+   <trkpt lat="52.55194" lon="13.430361"><ele>51</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
