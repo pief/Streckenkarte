@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 4 filtered ascend = 0 plain-ascend = 0 cost=8 energy=0.0kwh time= -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Björnsonstraße (Steig Nord) - Dreieck Björnsonstraße Weiche 273</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/52.55432/13.40266/standard&amp;lonlats=13.40309,52.554421;13.40303,52.554426&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.554421" lon="13.40309"><ele>48.5</ele></trkpt>
+   <trkpt lat="52.554423" lon="13.403059"><ele>48.75</ele></trkpt>
+   <trkpt lat="52.554424" lon="13.403029"><ele>48.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

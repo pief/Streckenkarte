@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 704 filtered ascend = 2 plain-ascend = 1 cost=1408 energy=0.0kwh time=56s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Abzweig Stahlheimer/Wisbyer Straße Weiche 068 - Schönhauser Allee/Bornholmer Straße (Steig Ost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=18/52.55350/13.41560/standard&amp;lonlats=13.425195,52.552591;13.415002,52.553701&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.552591" lon="13.425195"><ele>50</ele></trkpt>
+   <trkpt lat="52.552591" lon="13.425197"><ele>50</ele></trkpt>
+   <trkpt lat="52.552706" lon="13.424162"><ele>49.5</ele></trkpt>
+   <trkpt lat="52.552728" lon="13.423965"><ele>49.75</ele></trkpt>
+   <trkpt lat="52.552859" lon="13.422759"><ele>50</ele></trkpt>
+   <trkpt lat="52.552893" lon="13.422464"><ele>50</ele></trkpt>
+   <trkpt lat="52.553167" lon="13.419959"><ele>51.5</ele></trkpt>
+   <trkpt lat="52.553322" lon="13.418538"><ele>52.25</ele></trkpt>
+   <trkpt lat="52.553339" lon="13.418395"><ele>52.75</ele></trkpt>
+   <trkpt lat="52.553549" lon="13.416395"><ele>52</ele></trkpt>
+   <trkpt lat="52.553599" lon="13.41598"><ele>52</ele></trkpt>
+   <trkpt lat="52.553717" lon="13.415007"><ele>50.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
