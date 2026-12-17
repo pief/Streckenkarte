@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 622 filtered ascend = 5 plain-ascend = 5 cost=1244 energy=0.0kwh time=50s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Putselaan Weiche Ost-Süd - Abzweig Beijerlandselaan Weiche NNN1</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/51.89967/4.51072/standard&amp;lonlats=4.502094,51.898243;4.510361,51.899738&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="51.898237" lon="4.502093"><ele>0</ele></trkpt>
+   <trkpt lat="51.898243" lon="4.502244"><ele>0</ele></trkpt>
+   <trkpt lat="51.898247" lon="4.502371"><ele>0</ele></trkpt>
+   <trkpt lat="51.898248" lon="4.502437"><ele>0</ele></trkpt>
+   <trkpt lat="51.898297" lon="4.504649"><ele>1</ele></trkpt>
+   <trkpt lat="51.898318" lon="4.505318"><ele>1</ele></trkpt>
+   <trkpt lat="51.898326" lon="4.505518"><ele>1.75</ele></trkpt>
+   <trkpt lat="51.898329" lon="4.505603"><ele>1.75</ele></trkpt>
+   <trkpt lat="51.898394" lon="4.506449"><ele>2</ele></trkpt>
+   <trkpt lat="51.898435" lon="4.50682"><ele>2</ele></trkpt>
+   <trkpt lat="51.898501" lon="4.507261"><ele>2.5</ele></trkpt>
+   <trkpt lat="51.898656" lon="4.508111"><ele>3</ele></trkpt>
+   <trkpt lat="51.898745" lon="4.508549"><ele>3</ele></trkpt>
+   <trkpt lat="51.89878" lon="4.508673"><ele>3</ele></trkpt>
+   <trkpt lat="51.898846" lon="4.508847"><ele>3.5</ele></trkpt>
+   <trkpt lat="51.898913" lon="4.508987"><ele>3.5</ele></trkpt>
+   <trkpt lat="51.898969" lon="4.509098"><ele>3.25</ele></trkpt>
+   <trkpt lat="51.899329" lon="4.509816"><ele>3.75</ele></trkpt>
+   <trkpt lat="51.89939" lon="4.509921"><ele>3.75</ele></trkpt>
+   <trkpt lat="51.899502" lon="4.510086"><ele>4</ele></trkpt>
+   <trkpt lat="51.899606" lon="4.510214"><ele>4</ele></trkpt>
+   <trkpt lat="51.899679" lon="4.510293"><ele>3.75</ele></trkpt>
+   <trkpt lat="51.899735" lon="4.510358"><ele>4</ele></trkpt>
+   <trkpt lat="51.899737" lon="4.51036"><ele>5</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
