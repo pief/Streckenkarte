@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 345 filtered ascend = 1 plain-ascend = 1 cost=690 energy=0.0kwh time=28s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Om en Bij (Steig Nordwest) - Vaillantlaan (Steig Nordwest)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/52.06867/4.30273/standard&amp;lonlats=4.306933,52.070238;4.302509,52.068743&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.070241" lon="4.306928"><ele>0</ele></trkpt>
+   <trkpt lat="52.070232" lon="4.3069"><ele>0</ele></trkpt>
+   <trkpt lat="52.070184" lon="4.306759"><ele>0.25</ele></trkpt>
+   <trkpt lat="52.070086" lon="4.306492"><ele>0.25</ele></trkpt>
+   <trkpt lat="52.069741" lon="4.30548"><ele>1</ele></trkpt>
+   <trkpt lat="52.069526" lon="4.304852"><ele>1</ele></trkpt>
+   <trkpt lat="52.069274" lon="4.30411"><ele>1</ele></trkpt>
+   <trkpt lat="52.069141" lon="4.303716"><ele>1</ele></trkpt>
+   <trkpt lat="52.068976" lon="4.303232"><ele>0.5</ele></trkpt>
+   <trkpt lat="52.068929" lon="4.303057"><ele>0</ele></trkpt>
+   <trkpt lat="52.068924" lon="4.303044"><ele>0</ele></trkpt>
+   <trkpt lat="52.068888" lon="4.302941"><ele>0</ele></trkpt>
+   <trkpt lat="52.068743" lon="4.302514"><ele>0.75</ele></trkpt>
+   <trkpt lat="52.068741" lon="4.302509"><ele>1</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

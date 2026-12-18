@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 4 filtered ascend = 0 plain-ascend = 0 cost=8 energy=0.0kwh time= -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Haagse Markt (Steig Nordost-Nordwest) - Dreieck Haagse Markt Weiche 68</name>
+  <link href="https://brouter.damsy.net/latest/#map=21/52.06707/4.29787/standard&amp;lonlats=4.297938,52.06704;4.297909,52.067013&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.067038" lon="4.29794"><ele>0.75</ele></trkpt>
+   <trkpt lat="52.067023" lon="4.297922"><ele>0.75</ele></trkpt>
+   <trkpt lat="52.067015" lon="4.297913"><ele>1</ele></trkpt>
+   <trkpt lat="52.067012" lon="4.297908"><ele>1</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
