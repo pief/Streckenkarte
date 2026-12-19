@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 80 filtered ascend = 0 plain-ascend = 0 cost=160 energy=0.0kwh time=6s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Abzweig HMC Antoniushove Weiche 194 - HMC Antoniushove Weiche 291</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/52.09185/4.38281/standard&amp;lonlats=4.383113,52.091298;4.382931,52.091936&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.091297" lon="4.383112"><ele>0</ele></trkpt>
+   <trkpt lat="52.091299" lon="4.383115"><ele>-0.25</ele></trkpt>
+   <trkpt lat="52.09132" lon="4.383143"><ele>0</ele></trkpt>
+   <trkpt lat="52.091343" lon="4.383172"><ele>0</ele></trkpt>
+   <trkpt lat="52.091398" lon="4.383229"><ele>0</ele></trkpt>
+   <trkpt lat="52.091473" lon="4.383272"><ele>0</ele></trkpt>
+   <trkpt lat="52.091531" lon="4.383282"><ele>0</ele></trkpt>
+   <trkpt lat="52.091579" lon="4.383278"><ele>0</ele></trkpt>
+   <trkpt lat="52.091642" lon="4.383252"><ele>0</ele></trkpt>
+   <trkpt lat="52.091685" lon="4.383221"><ele>0</ele></trkpt>
+   <trkpt lat="52.091936" lon="4.382931"><ele>-0.25</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
