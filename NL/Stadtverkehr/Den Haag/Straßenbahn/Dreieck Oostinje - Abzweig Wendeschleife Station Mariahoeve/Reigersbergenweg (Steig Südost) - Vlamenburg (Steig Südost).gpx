@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 432 filtered ascend = 0 plain-ascend = 0 cost=866 energy=0.0kwh time=35s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Reigersbergenweg (Steig Südost) - Vlamenburg (Steig Südost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/52.09165/4.35848/standard&amp;lonlats=4.353425,52.089496;4.358328,52.091917&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.089496" lon="4.353423"><ele>0</ele></trkpt>
+   <trkpt lat="52.089499" lon="4.35343"><ele>0</ele></trkpt>
+   <trkpt lat="52.089518" lon="4.353468"><ele>0</ele></trkpt>
+   <trkpt lat="52.089554" lon="4.35354"><ele>0</ele></trkpt>
+   <trkpt lat="52.089613" lon="4.353661"><ele>0</ele></trkpt>
+   <trkpt lat="52.089928" lon="4.354298"><ele>0</ele></trkpt>
+   <trkpt lat="52.089981" lon="4.354409"><ele>0</ele></trkpt>
+   <trkpt lat="52.091573" lon="4.357636"><ele>0</ele></trkpt>
+   <trkpt lat="52.091641" lon="4.357773"><ele>0</ele></trkpt>
+   <trkpt lat="52.091702" lon="4.357894"><ele>0</ele></trkpt>
+   <trkpt lat="52.091916" lon="4.358328"><ele>-0.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

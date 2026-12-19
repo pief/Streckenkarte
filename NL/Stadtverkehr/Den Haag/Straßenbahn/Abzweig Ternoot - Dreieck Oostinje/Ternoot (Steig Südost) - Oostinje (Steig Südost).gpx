@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 445 filtered ascend = 0 plain-ascend = 0 cost=640 energy=0.0kwh time=36s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Ternoot (Steig Südost) - Oostinje (Steig Südost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/52.08394/4.33900/standard&amp;lonlats=4.333338,52.082238;4.339158,52.083979&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.082238" lon="4.333336"><ele>1</ele></trkpt>
+   <trkpt lat="52.082677" lon="4.334614"><ele>1</ele></trkpt>
+   <trkpt lat="52.083033" lon="4.335664"><ele>1</ele></trkpt>
+   <trkpt lat="52.083306" lon="4.336551"><ele>1</ele></trkpt>
+   <trkpt lat="52.08374" lon="4.338117"><ele>1</ele></trkpt>
+   <trkpt lat="52.083873" lon="4.33862"><ele>1</ele></trkpt>
+   <trkpt lat="52.083928" lon="4.338862"><ele>1</ele></trkpt>
+   <trkpt lat="52.083983" lon="4.339154"><ele>1</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

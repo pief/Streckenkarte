@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 50 filtered ascend = 0 plain-ascend = 1 cost=102 energy=0.0kwh time=4s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Oostinje Weiche 232 - Dreieck Oostinje Weiche 141</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/52.08397/4.33971/standard&amp;lonlats=4.339976,52.084154;4.339279,52.084041&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.084154" lon="4.339974"><ele>0.5</ele></trkpt>
+   <trkpt lat="52.084113" lon="4.339723"><ele>0</ele></trkpt>
+   <trkpt lat="52.084099" lon="4.339642"><ele>0</ele></trkpt>
+   <trkpt lat="52.084088" lon="4.339582"><ele>0</ele></trkpt>
+   <trkpt lat="52.084079" lon="4.339523"><ele>0</ele></trkpt>
+   <trkpt lat="52.084058" lon="4.339404"><ele>0.25</ele></trkpt>
+   <trkpt lat="52.084037" lon="4.339282"><ele>0.75</ele></trkpt>
+   <trkpt lat="52.084036" lon="4.33928"><ele>1</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

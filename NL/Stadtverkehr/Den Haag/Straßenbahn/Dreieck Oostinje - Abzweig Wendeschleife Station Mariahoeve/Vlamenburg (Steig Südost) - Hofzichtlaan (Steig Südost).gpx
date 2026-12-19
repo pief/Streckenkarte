@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 399 filtered ascend = 0 plain-ascend = 1 cost=798 energy=0.0kwh time=32s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Vlamenburg (Steig Südost) - Hofzichtlaan (Steig Südost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/52.09386/4.36261/standard&amp;lonlats=4.358328,52.091917;4.362979,52.094068&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.091916" lon="4.358328"><ele>-0.75</ele></trkpt>
+   <trkpt lat="52.092778" lon="4.360088"><ele>0</ele></trkpt>
+   <trkpt lat="52.09282" lon="4.360176"><ele>0</ele></trkpt>
+   <trkpt lat="52.092919" lon="4.360414"><ele>0</ele></trkpt>
+   <trkpt lat="52.093814" lon="4.362385"><ele>0</ele></trkpt>
+   <trkpt lat="52.093971" lon="4.362731"><ele>0</ele></trkpt>
+   <trkpt lat="52.094068" lon="4.362977"><ele>0</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

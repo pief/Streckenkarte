@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 92 filtered ascend = 0 plain-ascend = 0 cost=92 energy=0.0kwh time=7s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Abzweig Centraal Station Hoog Weiche 409 - Abzweig Centraal Station Hoog Weiche 412</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/52.08128/4.32612/standard&amp;lonlats=4.324852,52.081396;4.326094,52.081375&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="52.081393" lon="4.324853"/>
+   <trkpt lat="52.081395" lon="4.324857"/>
+   <trkpt lat="52.081487" lon="4.325162"/>
+   <trkpt lat="52.08151" lon="4.325307"/>
+   <trkpt lat="52.081519" lon="4.325466"/>
+   <trkpt lat="52.081515" lon="4.325553"/>
+   <trkpt lat="52.081491" lon="4.32572"/>
+   <trkpt lat="52.081447" lon="4.325886"/>
+   <trkpt lat="52.081376" lon="4.326094"/>
+   <trkpt lat="52.081375" lon="4.326094"/>
+  </trkseg>
+ </trk>
+</gpx>
