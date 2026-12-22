@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 161 filtered ascend = 0 plain-ascend = 0 cost=162 energy=0.0kwh time=13s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>SIV St Erth (Gleis 3) - St Erth Weiche 51</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/50.17097/-5.44296/standard&amp;lonlats=-5.444101,50.170656;-5.442196,50.171414&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="50.17066" lon="-5.444107"><ele>16.5</ele></trkpt>
+   <trkpt lat="50.170736" lon="-5.443934"><ele>16.25</ele></trkpt>
+   <trkpt lat="50.170879" lon="-5.443597"><ele>16.75</ele></trkpt>
+   <trkpt lat="50.17098" lon="-5.443337"><ele>16.75</ele></trkpt>
+   <trkpt lat="50.171218" lon="-5.442631"><ele>16</ele></trkpt>
+   <trkpt lat="50.171312" lon="-5.442403"><ele>15.75</ele></trkpt>
+   <trkpt lat="50.171413" lon="-5.442195"><ele>16</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
