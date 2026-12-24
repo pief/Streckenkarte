@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 308 filtered ascend = 1 plain-ascend = 1 cost=616 energy=0.0kwh time=25s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Mariannenplatz (Steig Nordwest) - Isartor (Steig Nordost-Nordwest)</name>
+  <link href="https://brouter.damsy.net/latest/#map=21/48.13405/11.58330/standard&amp;lonlats=11.586704,48.135169;11.583194,48.134035&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="48.13517" lon="11.586699"><ele>512.75</ele></trkpt>
+   <trkpt lat="48.135044" lon="11.586584"><ele>512.75</ele></trkpt>
+   <trkpt lat="48.134555" lon="11.58612"><ele>513</ele></trkpt>
+   <trkpt lat="48.134495" lon="11.586024"><ele>513</ele></trkpt>
+   <trkpt lat="48.13447" lon="11.585952"><ele>513</ele></trkpt>
+   <trkpt lat="48.134336" lon="11.585064"><ele>513</ele></trkpt>
+   <trkpt lat="48.13414" lon="11.583754"><ele>513</ele></trkpt>
+   <trkpt lat="48.134116" lon="11.583592"><ele>513</ele></trkpt>
+   <trkpt lat="48.134096" lon="11.583465"><ele>513</ele></trkpt>
+   <trkpt lat="48.134071" lon="11.583326"><ele>513</ele></trkpt>
+   <trkpt lat="48.134036" lon="11.583195"><ele>513.25</ele></trkpt>
+   <trkpt lat="48.134035" lon="11.583192"><ele>513.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
