@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 2 filtered ascend = 0 plain-ascend = 0 cost=4 energy=0.0kwh time= -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Pilgerhausstraße (Steig A) - Abzweig Wendeschleife Pilgerhausstraße Weiche Pil 1</name>
+  <link href="https://brouter.damsy.net/latest/#map=21/48.37071/10.90137/standard&amp;lonlats=10.901343,48.370669;10.901321,48.370671&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="48.370669" lon="10.901343"><ele>475.5</ele></trkpt>
+   <trkpt lat="48.37067" lon="10.901337"><ele>475.5</ele></trkpt>
+   <trkpt lat="48.37067" lon="10.901321"><ele>475.5</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
