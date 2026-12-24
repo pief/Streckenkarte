@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 520 filtered ascend = 0 plain-ascend = -1 cost=1040 energy=0.0kwh time=42s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Max-Weber-Platz (Steig Nord-Ost) - Friedensengel/Villa Stuck (Steig Südost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/48.14048/11.60021/standard&amp;lonlats=11.597959,48.136094;11.600006,48.140534&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="48.136092" lon="11.597959"><ele>525</ele></trkpt>
+   <trkpt lat="48.136099" lon="11.597961"><ele>525</ele></trkpt>
+   <trkpt lat="48.136247" lon="11.597997"><ele>525</ele></trkpt>
+   <trkpt lat="48.136452" lon="11.598056"><ele>525</ele></trkpt>
+   <trkpt lat="48.136496" lon="11.598071"><ele>525</ele></trkpt>
+   <trkpt lat="48.136613" lon="11.598121"><ele>525</ele></trkpt>
+   <trkpt lat="48.137168" lon="11.598383"><ele>525</ele></trkpt>
+   <trkpt lat="48.137227" lon="11.598412"><ele>524.75</ele></trkpt>
+   <trkpt lat="48.137312" lon="11.59845"><ele>524.75</ele></trkpt>
+   <trkpt lat="48.137756" lon="11.598663"><ele>524</ele></trkpt>
+   <trkpt lat="48.138129" lon="11.598835"><ele>523.75</ele></trkpt>
+   <trkpt lat="48.138349" lon="11.598935"><ele>524</ele></trkpt>
+   <trkpt lat="48.138387" lon="11.598952"><ele>524</ele></trkpt>
+   <trkpt lat="48.138646" lon="11.599064"><ele>524</ele></trkpt>
+   <trkpt lat="48.138988" lon="11.59921"><ele>524</ele></trkpt>
+   <trkpt lat="48.139151" lon="11.599281"><ele>524</ele></trkpt>
+   <trkpt lat="48.139811" lon="11.599619"><ele>523</ele></trkpt>
+   <trkpt lat="48.139905" lon="11.599667"><ele>523</ele></trkpt>
+   <trkpt lat="48.139963" lon="11.599695"><ele>523</ele></trkpt>
+   <trkpt lat="48.140497" lon="11.599977"><ele>523</ele></trkpt>
+   <trkpt lat="48.140535" lon="11.599999"><ele>523</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

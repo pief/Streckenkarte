@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 355 filtered ascend = 0 plain-ascend = -3 cost=710 energy=0.0kwh time=28s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Herkomerplatz (Steig Süd) - Effnerplatz (Gleis 1)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/48.15208/11.61340/standard&amp;lonlats=11.609121,48.150882;11.613551,48.152045&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="48.150882" lon="11.609119"><ele>524.5</ele></trkpt>
+   <trkpt lat="48.150905" lon="11.609264"><ele>524.5</ele></trkpt>
+   <trkpt lat="48.150951" lon="11.609487"><ele>524.5</ele></trkpt>
+   <trkpt lat="48.150976" lon="11.609607"><ele>524.25</ele></trkpt>
+   <trkpt lat="48.151082" lon="11.610049"><ele>524</ele></trkpt>
+   <trkpt lat="48.151285" lon="11.610796"><ele>524</ele></trkpt>
+   <trkpt lat="48.151439" lon="11.611295"><ele>522.75</ele></trkpt>
+   <trkpt lat="48.151721" lon="11.612135"><ele>522.75</ele></trkpt>
+   <trkpt lat="48.151785" lon="11.612351"><ele>522.25</ele></trkpt>
+   <trkpt lat="48.151856" lon="11.612643"><ele>522</ele></trkpt>
+   <trkpt lat="48.151885" lon="11.612786"><ele>522</ele></trkpt>
+   <trkpt lat="48.151909" lon="11.612914"><ele>522</ele></trkpt>
+   <trkpt lat="48.152022" lon="11.613488"><ele>521.25</ele></trkpt>
+   <trkpt lat="48.152039" lon="11.613553"><ele>521</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
