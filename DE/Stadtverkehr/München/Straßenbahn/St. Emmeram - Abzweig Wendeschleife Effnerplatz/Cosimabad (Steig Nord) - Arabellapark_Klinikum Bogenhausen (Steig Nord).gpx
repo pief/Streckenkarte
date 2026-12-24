@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 360 filtered ascend = 0 plain-ascend = 0 cost=720 energy=0.0kwh time=29s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Cosimabad (Steig Nord) - Arabellapark/Klinikum Bogenhausen (Steig Nord)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/48.15377/11.62359/standard&amp;lonlats=11.628372,48.153573;11.623538,48.153762&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="48.153574" lon="11.628372"><ele>520</ele></trkpt>
+   <trkpt lat="48.153583" lon="11.628208"><ele>520</ele></trkpt>
+   <trkpt lat="48.153595" lon="11.627789"><ele>520</ele></trkpt>
+   <trkpt lat="48.153603" lon="11.626794"><ele>519.25</ele></trkpt>
+   <trkpt lat="48.153656" lon="11.625721"><ele>520</ele></trkpt>
+   <trkpt lat="48.153738" lon="11.624347"><ele>520</ele></trkpt>
+   <trkpt lat="48.153759" lon="11.623646"><ele>520</ele></trkpt>
+   <trkpt lat="48.153759" lon="11.623537"><ele>520</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

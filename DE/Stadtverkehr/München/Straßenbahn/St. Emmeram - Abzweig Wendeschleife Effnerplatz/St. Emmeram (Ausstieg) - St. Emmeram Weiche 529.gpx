@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 110 filtered ascend = 1 plain-ascend = 1 cost=220 energy=0.0kwh time=9s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>St. Emmeram (Ausstieg) - St. Emmeram Weiche 529</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/48.17589/11.63154/standard&amp;lonlats=11.631421,48.176503;11.631097,48.176204&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="48.176503" lon="11.631421"><ele>512.75</ele></trkpt>
+   <trkpt lat="48.176509" lon="11.631417"><ele>512.75</ele></trkpt>
+   <trkpt lat="48.176563" lon="11.631368"><ele>513</ele></trkpt>
+   <trkpt lat="48.176604" lon="11.63131"><ele>513</ele></trkpt>
+   <trkpt lat="48.176635" lon="11.631232"><ele>513</ele></trkpt>
+   <trkpt lat="48.176653" lon="11.631144"><ele>513</ele></trkpt>
+   <trkpt lat="48.176656" lon="11.631075"><ele>513</ele></trkpt>
+   <trkpt lat="48.176639" lon="11.630962"><ele>513.5</ele></trkpt>
+   <trkpt lat="48.176609" lon="11.630887"><ele>513.75</ele></trkpt>
+   <trkpt lat="48.176562" lon="11.630825"><ele>514</ele></trkpt>
+   <trkpt lat="48.176494" lon="11.630774"><ele>514</ele></trkpt>
+   <trkpt lat="48.176432" lon="11.630761"><ele>514</ele></trkpt>
+   <trkpt lat="48.176376" lon="11.630769"><ele>514</ele></trkpt>
+   <trkpt lat="48.176321" lon="11.630802"><ele>514</ele></trkpt>
+   <trkpt lat="48.176288" lon="11.630833"><ele>514</ele></trkpt>
+   <trkpt lat="48.176244" lon="11.630905"><ele>513.75</ele></trkpt>
+   <trkpt lat="48.176219" lon="11.630982"><ele>513.75</ele></trkpt>
+   <trkpt lat="48.176202" lon="11.631096"><ele>513.5</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
