@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 256 filtered ascend = 1 plain-ascend = 0 cost=512 energy=0.0kwh time=20s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Tremelloni (Steig Südost) - Tremelloni-Anassagora (Steig Südost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/45.51427/9.23120/standard&amp;lonlats=9.227873,45.513958;9.231069,45.514341&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.513955" lon="9.227873"><ele>131</ele></trkpt>
+   <trkpt lat="45.513965" lon="9.227925"><ele>131</ele></trkpt>
+   <trkpt lat="45.513976" lon="9.227983"><ele>131</ele></trkpt>
+   <trkpt lat="45.513989" lon="9.228069"><ele>131.25</ele></trkpt>
+   <trkpt lat="45.513992" lon="9.228194"><ele>131.25</ele></trkpt>
+   <trkpt lat="45.513984" lon="9.228293"><ele>131.25</ele></trkpt>
+   <trkpt lat="45.513942" lon="9.228557"><ele>131</ele></trkpt>
+   <trkpt lat="45.513946" lon="9.228722"><ele>131</ele></trkpt>
+   <trkpt lat="45.514111" lon="9.229707"><ele>132</ele></trkpt>
+   <trkpt lat="45.514118" lon="9.22975"><ele>131.75</ele></trkpt>
+   <trkpt lat="45.514316" lon="9.230914"><ele>131</ele></trkpt>
+   <trkpt lat="45.514343" lon="9.231066"><ele>130.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

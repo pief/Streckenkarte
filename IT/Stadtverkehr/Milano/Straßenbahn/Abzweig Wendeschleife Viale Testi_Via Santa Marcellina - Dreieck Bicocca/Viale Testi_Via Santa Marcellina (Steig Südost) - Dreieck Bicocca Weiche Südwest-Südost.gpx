@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 252 filtered ascend = 1 plain-ascend = 0 cost=504 energy=0.0kwh time=20s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Viale Testi/Via Santa Marcellina (Steig Südost) - Dreieck Bicocca Weiche Südwest-Südost</name>
+  <link href="https://brouter.damsy.net/latest/#map=17/45.51356/9.20822/standard&amp;lonlats=9.204032,45.511925;9.205225,45.514037&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.511924" lon="9.204031"><ele>131</ele></trkpt>
+   <trkpt lat="45.512703" lon="9.204473"><ele>132</ele></trkpt>
+   <trkpt lat="45.514035" lon="9.205226"><ele>130</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

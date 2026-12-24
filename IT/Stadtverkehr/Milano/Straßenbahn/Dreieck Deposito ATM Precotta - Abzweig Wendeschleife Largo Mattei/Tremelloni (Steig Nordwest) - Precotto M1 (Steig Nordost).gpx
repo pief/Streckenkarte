@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 251 filtered ascend = 0 plain-ascend = 0 cost=502 energy=0.0kwh time=20s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Tremelloni (Steig Nordwest) - Precotto M1 (Steig Nordost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/45.51356/9.22419/standard&amp;lonlats=9.227488,45.51392;9.224372,45.513622&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.513919" lon="9.227487"><ele>131</ele></trkpt>
+   <trkpt lat="45.51356" lon="9.225593"><ele>131</ele></trkpt>
+   <trkpt lat="45.513539" lon="9.225457"><ele>130.75</ele></trkpt>
+   <trkpt lat="45.513529" lon="9.225348"><ele>130.75</ele></trkpt>
+   <trkpt lat="45.513526" lon="9.225117"><ele>130.75</ele></trkpt>
+   <trkpt lat="45.51353" lon="9.225032"><ele>130.75</ele></trkpt>
+   <trkpt lat="45.513544" lon="9.224896"><ele>131</ele></trkpt>
+   <trkpt lat="45.513558" lon="9.224796"><ele>131</ele></trkpt>
+   <trkpt lat="45.513619" lon="9.224387"><ele>131</ele></trkpt>
+   <trkpt lat="45.513621" lon="9.224371"><ele>131</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
