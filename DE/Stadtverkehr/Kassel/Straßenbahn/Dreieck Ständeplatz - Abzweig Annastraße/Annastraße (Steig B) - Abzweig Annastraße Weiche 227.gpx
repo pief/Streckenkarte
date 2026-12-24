@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 61 filtered ascend = 1 plain-ascend = 1 cost=122 energy=0.0kwh time=5s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Annastraße (Steig B) - Abzweig Annastraße Weiche 227</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/51.31542/9.47922/standard&amp;lonlats=9.479192,51.315352;9.478318,51.315433&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="51.315352" lon="9.479192"><ele>182.25</ele></trkpt>
+   <trkpt lat="51.315383" lon="9.478862"><ele>183</ele></trkpt>
+   <trkpt lat="51.315432" lon="9.478317"><ele>183.5</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
