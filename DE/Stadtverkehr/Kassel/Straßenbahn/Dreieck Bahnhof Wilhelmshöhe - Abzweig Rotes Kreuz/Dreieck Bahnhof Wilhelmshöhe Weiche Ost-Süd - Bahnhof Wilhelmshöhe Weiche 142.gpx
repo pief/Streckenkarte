@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 83 filtered ascend = 0 plain-ascend = 0 cost=166 energy=0.0kwh time=7s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Bahnhof Wilhelmshöhe Weiche Ost-Süd - Bahnhof Wilhelmshöhe Weiche 142</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/51.31321/9.44642/standard&amp;lonlats=9.445033,51.313492;9.446107,51.313252&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="51.313492" lon="9.445033"><ele>194</ele></trkpt>
+   <trkpt lat="51.313456" lon="9.445655"><ele>194</ele></trkpt>
+   <trkpt lat="51.313435" lon="9.445761"><ele>194</ele></trkpt>
+   <trkpt lat="51.313426" lon="9.445788"><ele>194</ele></trkpt>
+   <trkpt lat="51.313398" lon="9.445847"><ele>193.75</ele></trkpt>
+   <trkpt lat="51.313336" lon="9.445958"><ele>193.75</ele></trkpt>
+   <trkpt lat="51.313251" lon="9.446107"><ele>194.25</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

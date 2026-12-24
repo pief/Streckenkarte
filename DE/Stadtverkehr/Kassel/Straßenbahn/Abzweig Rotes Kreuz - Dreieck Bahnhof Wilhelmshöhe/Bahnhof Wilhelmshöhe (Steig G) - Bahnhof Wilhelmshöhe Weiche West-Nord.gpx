@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 41 filtered ascend = 1 plain-ascend = 2 cost=82 energy=0.0kwh time=3s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Bahnhof Wilhelmshöhe (Steig G) - Bahnhof Wilhelmshöhe Weiche West-Nord</name>
+  <link href="https://brouter.damsy.net/latest/#map=18/51.31323/9.44686/standard&amp;lonlats=9.446561,51.313284;9.446001,51.313354&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="51.313284" lon="9.446561"><ele>192.25</ele></trkpt>
+   <trkpt lat="51.31329" lon="9.44646"><ele>192.75</ele></trkpt>
+   <trkpt lat="51.313306" lon="9.446159"><ele>193.75</ele></trkpt>
+   <trkpt lat="51.313328" lon="9.446065"><ele>194</ele></trkpt>
+   <trkpt lat="51.313349" lon="9.446012"><ele>193.75</ele></trkpt>
+   <trkpt lat="51.313353" lon="9.446002"><ele>193.75</ele></trkpt>
+   <trkpt lat="51.313353" lon="9.446"><ele>193.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

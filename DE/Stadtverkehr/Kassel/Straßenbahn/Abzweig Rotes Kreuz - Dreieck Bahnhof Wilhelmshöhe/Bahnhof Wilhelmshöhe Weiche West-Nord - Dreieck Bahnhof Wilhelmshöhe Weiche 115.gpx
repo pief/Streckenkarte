@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 71 filtered ascend = 0 plain-ascend = 0 cost=142 energy=0.0kwh time=6s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Bahnhof Wilhelmshöhe Weiche West-Nord - Dreieck Bahnhof Wilhelmshöhe Weiche 115</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/51.31347/9.44517/standard&amp;lonlats=9.446,51.313353;9.445036,51.31352&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="51.313353" lon="9.446"><ele>193.75</ele></trkpt>
+   <trkpt lat="51.313367" lon="9.445977"><ele>193.75</ele></trkpt>
+   <trkpt lat="51.313407" lon="9.445906"><ele>193.75</ele></trkpt>
+   <trkpt lat="51.313434" lon="9.445858"><ele>193.75</ele></trkpt>
+   <trkpt lat="51.313458" lon="9.445792"><ele>194</ele></trkpt>
+   <trkpt lat="51.313483" lon="9.445663"><ele>194</ele></trkpt>
+   <trkpt lat="51.313497" lon="9.445512"><ele>194</ele></trkpt>
+   <trkpt lat="51.313518" lon="9.445035"><ele>194</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

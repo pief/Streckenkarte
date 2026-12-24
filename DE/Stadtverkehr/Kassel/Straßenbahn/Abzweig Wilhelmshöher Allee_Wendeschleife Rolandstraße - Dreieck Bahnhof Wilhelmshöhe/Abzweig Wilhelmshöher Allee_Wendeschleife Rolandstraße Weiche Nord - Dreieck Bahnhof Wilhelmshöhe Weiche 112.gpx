@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 104 filtered ascend = 0 plain-ascend = -3 cost=208 energy=0.0kwh time=8s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Abzweig Wilhelmshöher Allee/Wendeschleife Rolandstraße Weiche Nord - Dreieck Bahnhof Wilhelmshöhe Weiche 112</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/51.31354/9.44448/standard&amp;lonlats=9.442434,51.313672;9.443918,51.3136&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="51.313672" lon="9.442434"><ele>200</ele></trkpt>
+   <trkpt lat="51.313672" lon="9.44244"><ele>200</ele></trkpt>
+   <trkpt lat="51.313599" lon="9.443917"><ele>195.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
