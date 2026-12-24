@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 48 filtered ascend = 0 plain-ascend = 0 cost=96 energy=0.0kwh time=4s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Isartor Weiche 644 - Isartor (Steig Südost-Südwest)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/48.13346/11.58297/standard&amp;lonlats=11.58298,48.133678;11.583266,48.133295&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="48.133677" lon="11.58298"><ele>514</ele></trkpt>
+   <trkpt lat="48.133639" lon="11.58301"><ele>514</ele></trkpt>
+   <trkpt lat="48.133326" lon="11.583249"><ele>514</ele></trkpt>
+   <trkpt lat="48.133296" lon="11.583271"><ele>514</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
