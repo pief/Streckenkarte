@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 270 filtered ascend = 3 plain-ascend = 4 cost=540 energy=0.0kwh time=22s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Rotes Kreuz (Steig Nord) - Bahnhof Wilhelmshöhe Weiche 143</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/51.31339/9.44839/standard&amp;lonlats=9.45199,51.31323;9.448192,51.313284&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="51.31323" lon="9.45199"><ele>188</ele></trkpt>
+   <trkpt lat="51.313233" lon="9.45195"><ele>188</ele></trkpt>
+   <trkpt lat="51.313309" lon="9.450437"><ele>189.5</ele></trkpt>
+   <trkpt lat="51.313317" lon="9.450278"><ele>190</ele></trkpt>
+   <trkpt lat="51.313393" lon="9.448724"><ele>190.5</ele></trkpt>
+   <trkpt lat="51.313399" lon="9.448592"><ele>190.75</ele></trkpt>
+   <trkpt lat="51.313396" lon="9.448461"><ele>190.75</ele></trkpt>
+   <trkpt lat="51.313379" lon="9.448389"><ele>190.75</ele></trkpt>
+   <trkpt lat="51.313358" lon="9.448332"><ele>190.75</ele></trkpt>
+   <trkpt lat="51.313311" lon="9.448245"><ele>191.25</ele></trkpt>
+   <trkpt lat="51.313303" lon="9.44823"><ele>191.25</ele></trkpt>
+   <trkpt lat="51.313282" lon="9.448192"><ele>191.5</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
