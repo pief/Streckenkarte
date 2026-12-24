@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 105 filtered ascend = 0 plain-ascend = 1 cost=212 energy=0.0kwh time=8s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Piazzale Antonio Baiamonti Weiche Süd-Ost - Dreieck Piazzale Antonio Baiamonti Weiche Nord-Ost</name>
+  <link href="https://brouter.damsy.net/latest/#map=18/45.48222/9.18058/standard&amp;lonlats=9.181465,45.482068;9.181578,45.482766;9.181614,45.483007&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.482066" lon="9.181465"><ele>122.25</ele></trkpt>
+   <trkpt lat="45.482071" lon="9.181466"><ele>122.25</ele></trkpt>
+   <trkpt lat="45.482366" lon="9.181514"><ele>122.25</ele></trkpt>
+   <trkpt lat="45.482481" lon="9.181532"><ele>122.5</ele></trkpt>
+   <trkpt lat="45.482559" lon="9.181545"><ele>122.5</ele></trkpt>
+   <trkpt lat="45.482632" lon="9.181557"><ele>122.75</ele></trkpt>
+   <trkpt lat="45.482765" lon="9.181577"><ele>123</ele></trkpt>
+   <trkpt lat="45.482778" lon="9.18158"><ele>123</ele></trkpt>
+   <trkpt lat="45.482984" lon="9.181613"><ele>123</ele></trkpt>
+   <trkpt lat="45.483005" lon="9.181616"><ele>123</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

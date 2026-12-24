@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 55 filtered ascend = 0 plain-ascend = 1 cost=112 energy=0.0kwh time=4s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Via Farini/Viale Stelvio Weiche Nordost-Nordwest - Dreieck Via Farini/Viale Stelvio Weiche Südwest-Nordwest</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/45.49446/9.18544/standard&amp;lonlats=9.185422,45.494811;9.185257,45.494457;9.185196,45.494357&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.49481" lon="9.185423"><ele>126.5</ele></trkpt>
+   <trkpt lat="45.494794" lon="9.185416"><ele>126.25</ele></trkpt>
+   <trkpt lat="45.494574" lon="9.185321"><ele>126.5</ele></trkpt>
+   <trkpt lat="45.494457" lon="9.185254"><ele>127</ele></trkpt>
+   <trkpt lat="45.494358" lon="9.185199"><ele>127</ele></trkpt>
+   <trkpt lat="45.494355" lon="9.185198"><ele>127</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
