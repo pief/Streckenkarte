@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 32 filtered ascend = 0 plain-ascend = 0 cost=66 energy=0.0kwh time=3s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Bicocca Weiche Südost-Nord - Dreieck Bicocca Weiche Nordost-Südost</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.51584/9.20655/standard&amp;lonlats=9.206114,45.515125;9.205967,45.515357&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.515125" lon="9.206114"><ele>132.75</ele></trkpt>
+   <trkpt lat="45.515126" lon="9.206114"><ele>133</ele></trkpt>
+   <trkpt lat="45.515172" lon="9.206026"><ele>133</ele></trkpt>
+   <trkpt lat="45.515207" lon="9.205993"><ele>133</ele></trkpt>
+   <trkpt lat="45.515243" lon="9.205971"><ele>133</ele></trkpt>
+   <trkpt lat="45.515306" lon="9.20596"><ele>133</ele></trkpt>
+   <trkpt lat="45.515355" lon="9.205973"><ele>133</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
