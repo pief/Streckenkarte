@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 43 filtered ascend = 0 plain-ascend = 0 cost=86 energy=0.0kwh time=3s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Lanza Weiche Nordwest-Nordost - Lanza M2 (Steig Nordost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/45.47217/9.18186/standard&amp;lonlats=9.182328,45.471871;9.181987,45.472169&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.471871" lon="9.182328"><ele>122</ele></trkpt>
+   <trkpt lat="45.471879" lon="9.182319"><ele>122</ele></trkpt>
+   <trkpt lat="45.471941" lon="9.182248"><ele>122</ele></trkpt>
+   <trkpt lat="45.471998" lon="9.182182"><ele>122</ele></trkpt>
+   <trkpt lat="45.472167" lon="9.18199"><ele>122</ele></trkpt>
+   <trkpt lat="45.472169" lon="9.181987"><ele>122.25</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

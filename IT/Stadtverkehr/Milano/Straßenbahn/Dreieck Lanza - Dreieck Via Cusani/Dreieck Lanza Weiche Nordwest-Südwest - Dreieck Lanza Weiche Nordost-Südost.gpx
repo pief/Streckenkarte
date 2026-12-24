@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 50 filtered ascend = 0 plain-ascend = 0 cost=102 energy=0.0kwh time=4s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Lanza Weiche Nordwest-Südwest - Dreieck Lanza Weiche Nordost-Südost</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.47181/9.18300/standard&amp;lonlats=9.182293,45.471857;9.182884,45.471813&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.471857" lon="9.182293"><ele>121.75</ele></trkpt>
+   <trkpt lat="45.471856" lon="9.182295"><ele>121.75</ele></trkpt>
+   <trkpt lat="45.471816" lon="9.182357"><ele>122</ele></trkpt>
+   <trkpt lat="45.471787" lon="9.182424"><ele>122</ele></trkpt>
+   <trkpt lat="45.471772" lon="9.182475"><ele>122</ele></trkpt>
+   <trkpt lat="45.471763" lon="9.182531"><ele>122</ele></trkpt>
+   <trkpt lat="45.471757" lon="9.182609"><ele>122</ele></trkpt>
+   <trkpt lat="45.471762" lon="9.182664"><ele>122</ele></trkpt>
+   <trkpt lat="45.471766" lon="9.182691"><ele>122</ele></trkpt>
+   <trkpt lat="45.471772" lon="9.182717"><ele>122</ele></trkpt>
+   <trkpt lat="45.471775" lon="9.182732"><ele>122</ele></trkpt>
+   <trkpt lat="45.471812" lon="9.182883"><ele>122</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

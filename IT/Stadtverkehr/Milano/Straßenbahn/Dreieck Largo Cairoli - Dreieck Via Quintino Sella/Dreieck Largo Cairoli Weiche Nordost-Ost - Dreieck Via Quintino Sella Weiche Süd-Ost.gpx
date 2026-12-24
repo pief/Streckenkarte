@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 130 filtered ascend = 0 plain-ascend = 0 cost=260 energy=0.0kwh time=10s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Largo Cairoli Weiche Nordost-Ost - Dreieck Via Quintino Sella Weiche Süd-Ost</name>
+  <link href="https://brouter.damsy.net/latest/#map=17/45.46977/9.18344/standard&amp;lonlats=9.182975,45.46886;9.183391,45.469976&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.46886" lon="9.182975"><ele>120.75</ele></trkpt>
+   <trkpt lat="45.469037" lon="9.183105"><ele>121</ele></trkpt>
+   <trkpt lat="45.469201" lon="9.183198"><ele>120.75</ele></trkpt>
+   <trkpt lat="45.469388" lon="9.183281"><ele>120.75</ele></trkpt>
+   <trkpt lat="45.469643" lon="9.183358"><ele>121</ele></trkpt>
+   <trkpt lat="45.469811" lon="9.183384"><ele>121</ele></trkpt>
+   <trkpt lat="45.469975" lon="9.18339"><ele>121</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
