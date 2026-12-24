@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 40 filtered ascend = 0 plain-ascend = 0 cost=80 energy=0.0kwh time=3s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Abzweig Wendeschleife Holländische Straße Weiche Nord - Holländische Straße (Steig A)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/51.33995/9.48129/standard&amp;lonlats=9.48107,51.340336;9.481451,51.340069&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="51.340336" lon="9.48107"><ele>167</ele></trkpt>
+   <trkpt lat="51.34012" lon="9.481374"><ele>167</ele></trkpt>
+   <trkpt lat="51.340069" lon="9.481451"><ele>167.25</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
