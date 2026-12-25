@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 60 filtered ascend = 0 plain-ascend = 0 cost=120 energy=0.0kwh time=5s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Ospedale Maggiore Weiche Südwest-Nordwest - Ospedale Maggiore (Niguarda) (Steig Südwest-Nordwest)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.50848/9.19030/standard&amp;lonlats=9.189695,45.508875;9.189443,45.508361&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.508873" lon="9.189696"><ele>132</ele></trkpt>
+   <trkpt lat="45.508818" lon="9.189669"><ele>132</ele></trkpt>
+   <trkpt lat="45.508762" lon="9.189641"><ele>132</ele></trkpt>
+   <trkpt lat="45.508472" lon="9.189501"><ele>132</ele></trkpt>
+   <trkpt lat="45.508359" lon="9.189445"><ele>132</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

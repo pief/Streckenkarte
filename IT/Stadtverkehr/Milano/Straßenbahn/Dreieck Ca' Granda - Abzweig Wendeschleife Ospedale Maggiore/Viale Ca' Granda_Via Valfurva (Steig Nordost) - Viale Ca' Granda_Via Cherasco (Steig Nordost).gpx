@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 260 filtered ascend = 0 plain-ascend = 0 cost=520 energy=0.0kwh time=21s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Viale Ca' Granda/Via Valfurva (Steig Nordost) - Viale Ca' Granda/Via Cherasco (Steig Nordost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.50838/9.19292/standard&amp;lonlats=9.195442,45.507706;9.19229,45.50846&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.507701" lon="9.195439"><ele>131</ele></trkpt>
+   <trkpt lat="45.507725" lon="9.195339"><ele>131</ele></trkpt>
+   <trkpt lat="45.507744" lon="9.195262"><ele>131</ele></trkpt>
+   <trkpt lat="45.507823" lon="9.194933"><ele>130.75</ele></trkpt>
+   <trkpt lat="45.507842" lon="9.194853"><ele>130.75</ele></trkpt>
+   <trkpt lat="45.508457" lon="9.192291"><ele>131</ele></trkpt>
+   <trkpt lat="45.508457" lon="9.192288"><ele>131</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

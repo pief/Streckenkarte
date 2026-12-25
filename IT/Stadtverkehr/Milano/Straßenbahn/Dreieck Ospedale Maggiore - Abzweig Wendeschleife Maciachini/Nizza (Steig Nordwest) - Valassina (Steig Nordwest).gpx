@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 211 filtered ascend = 0 plain-ascend = 0 cost=422 energy=0.0kwh time=17s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Nizza (Steig Nordwest) - Valassina (Steig Nordwest)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.50120/9.18811/standard&amp;lonlats=9.188962,45.502868;9.18817,45.501039&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.502868" lon="9.188955"><ele>130</ele></trkpt>
+   <trkpt lat="45.50281" lon="9.18893"><ele>130</ele></trkpt>
+   <trkpt lat="45.502724" lon="9.188893"><ele>129.75</ele></trkpt>
+   <trkpt lat="45.501663" lon="9.188437"><ele>129</ele></trkpt>
+   <trkpt lat="45.501557" lon="9.18839"><ele>129</ele></trkpt>
+   <trkpt lat="45.501382" lon="9.188319"><ele>129</ele></trkpt>
+   <trkpt lat="45.501301" lon="9.188284"><ele>129</ele></trkpt>
+   <trkpt lat="45.501074" lon="9.188186"><ele>129</ele></trkpt>
+   <trkpt lat="45.501037" lon="9.18817"><ele>129.25</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

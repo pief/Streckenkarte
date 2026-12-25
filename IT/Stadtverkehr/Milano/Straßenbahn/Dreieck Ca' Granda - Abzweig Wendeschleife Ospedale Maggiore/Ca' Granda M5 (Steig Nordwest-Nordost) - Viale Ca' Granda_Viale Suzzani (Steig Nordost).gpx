@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 133 filtered ascend = 1 plain-ascend = 1 cost=266 energy=0.0kwh time=11s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Ca' Granda M5 (Steig Nordwest-Nordost) - Viale Ca' Granda/Viale Suzzani (Steig Nordost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.50701/9.19864/standard&amp;lonlats=9.199915,45.506633;9.198311,45.507014&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.506628" lon="9.199912"><ele>129</ele></trkpt>
+   <trkpt lat="45.506988" lon="9.198414"><ele>130</ele></trkpt>
+   <trkpt lat="45.507012" lon="9.19831"><ele>130</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

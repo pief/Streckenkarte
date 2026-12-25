@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 5 filtered ascend = 0 plain-ascend = 0 cost=10 energy=0.0kwh time= -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Ca' Granda M5 (Steig Nordwest-Südwest) - Dreieck Ca' Granda M5 Weiche Nordwest-Südwest</name>
+  <link href="https://brouter.damsy.net/latest/#map=21/45.50641/9.20015/standard&amp;lonlats=9.200051,45.506422;9.200103,45.506412&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.506422" lon="9.200051"><ele>128.75</ele></trkpt>
+   <trkpt lat="45.506421" lon="9.200056"><ele>128.75</ele></trkpt>
+   <trkpt lat="45.506408" lon="9.200101"><ele>128.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 225 filtered ascend = 1 plain-ascend = 1 cost=450 energy=0.0kwh time=18s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Valassina (Steig Südost) - Nizza (Steig Südost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=18/45.50255/9.18896/standard&amp;lonlats=9.188282,45.501202;9.189103,45.503144&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.501201" lon="9.188281"><ele>129</ele></trkpt>
+   <trkpt lat="45.501287" lon="9.188319"><ele>129</ele></trkpt>
+   <trkpt lat="45.501364" lon="9.188351"><ele>129</ele></trkpt>
+   <trkpt lat="45.501529" lon="9.188419"><ele>129</ele></trkpt>
+   <trkpt lat="45.501655" lon="9.188475"><ele>129</ele></trkpt>
+   <trkpt lat="45.502717" lon="9.188932"><ele>129.75</ele></trkpt>
+   <trkpt lat="45.502802" lon="9.188967"><ele>130</ele></trkpt>
+   <trkpt lat="45.503044" lon="9.189072"><ele>130</ele></trkpt>
+   <trkpt lat="45.503141" lon="9.189112"><ele>130</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

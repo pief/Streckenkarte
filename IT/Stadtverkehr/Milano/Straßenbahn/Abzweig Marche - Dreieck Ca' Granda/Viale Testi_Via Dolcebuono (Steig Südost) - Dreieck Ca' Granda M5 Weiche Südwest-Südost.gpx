@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 261 filtered ascend = 1 plain-ascend = 1 cost=522 energy=0.0kwh time=21s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Viale Testi/Via Dolcebuono (Steig Südost) - Dreieck Ca' Granda M5 Weiche Südwest-Südost</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.50637/9.20060/standard&amp;lonlats=9.199495,45.503969;9.200759,45.506145&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.503968" lon="9.199494"><ele>128</ele></trkpt>
+   <trkpt lat="45.503977" lon="9.1995"><ele>128</ele></trkpt>
+   <trkpt lat="45.504199" lon="9.199661"><ele>128</ele></trkpt>
+   <trkpt lat="45.50518" lon="9.200214"><ele>129</ele></trkpt>
+   <trkpt lat="45.505504" lon="9.200403"><ele>129</ele></trkpt>
+   <trkpt lat="45.506143" lon="9.20076"><ele>129</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

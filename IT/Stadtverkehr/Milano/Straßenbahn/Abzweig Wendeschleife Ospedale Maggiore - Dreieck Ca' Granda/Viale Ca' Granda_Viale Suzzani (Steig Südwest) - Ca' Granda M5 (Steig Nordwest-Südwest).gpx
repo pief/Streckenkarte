@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 185 filtered ascend = 0 plain-ascend = 0 cost=370 energy=0.0kwh time=15s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Viale Ca' Granda/Viale Suzzani (Steig Südwest) - Ca' Granda M5 (Steig Nordwest-Südwest)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/45.50633/9.20010/standard&amp;lonlats=9.197819,45.506975;9.200052,45.506424&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.506974" lon="9.197818"><ele>130</ele></trkpt>
+   <trkpt lat="45.506939" lon="9.19797"><ele>130</ele></trkpt>
+   <trkpt lat="45.506911" lon="9.19808"><ele>130</ele></trkpt>
+   <trkpt lat="45.506887" lon="9.198184"><ele>130</ele></trkpt>
+   <trkpt lat="45.506544" lon="9.199617"><ele>129</ele></trkpt>
+   <trkpt lat="45.506422" lon="9.200051"><ele>128.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

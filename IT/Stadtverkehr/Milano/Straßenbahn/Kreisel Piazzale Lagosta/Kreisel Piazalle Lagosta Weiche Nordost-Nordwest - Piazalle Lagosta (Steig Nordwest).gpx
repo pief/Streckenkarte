@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 39 filtered ascend = 0 plain-ascend = 0 cost=78 energy=0.0kwh time=3s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Kreisel Piazalle Lagosta Weiche Nordost-Nordwest - Piazalle Lagosta (Steig Nordwest)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/45.48967/9.19121/standard&amp;lonlats=9.191048,45.489885;9.190864,45.489558&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.489884" lon="9.191047"><ele>124.75</ele></trkpt>
+   <trkpt lat="45.489651" lon="9.190915"><ele>125</ele></trkpt>
+   <trkpt lat="45.489557" lon="9.190863"><ele>125</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

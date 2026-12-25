@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 142 filtered ascend = 1 plain-ascend = 1 cost=284 energy=0.0kwh time=11s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Viale Ca' Granda/Via Cherasco (Steig Nordost) - Ospedale Maggiore (Steig Südost-Nordost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.50899/9.19098/standard&amp;lonlats=9.19229,45.50846;9.190589,45.50886&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.508457" lon="9.192288"><ele>131</ele></trkpt>
+   <trkpt lat="45.508477" lon="9.192209"><ele>131</ele></trkpt>
+   <trkpt lat="45.508502" lon="9.192104"><ele>131.25</ele></trkpt>
+   <trkpt lat="45.508527" lon="9.191998"><ele>131.5</ele></trkpt>
+   <trkpt lat="45.50881" lon="9.190821"><ele>132</ele></trkpt>
+   <trkpt lat="45.508865" lon="9.190593"><ele>132</ele></trkpt>
+   <trkpt lat="45.508865" lon="9.190591"><ele>132</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

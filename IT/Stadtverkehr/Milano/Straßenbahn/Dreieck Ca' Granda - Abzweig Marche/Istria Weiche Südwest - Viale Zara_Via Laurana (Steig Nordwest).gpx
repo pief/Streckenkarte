@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 235 filtered ascend = 0 plain-ascend = 0 cost=472 energy=0.0kwh time=19s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Istria Weiche Südwest - Viale Zara/Via Laurana (Steig Nordwest)</name>
+  <link href="https://brouter.damsy.net/latest/#map=21/45.49955/9.19654/standard&amp;lonlats=9.197555,45.501398;9.196444,45.499424&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.501396" lon="9.197559"><ele>127.5</ele></trkpt>
+   <trkpt lat="45.501314" lon="9.197513"><ele>127.75</ele></trkpt>
+   <trkpt lat="45.501281" lon="9.197494"><ele>128</ele></trkpt>
+   <trkpt lat="45.500697" lon="9.197162"><ele>128</ele></trkpt>
+   <trkpt lat="45.50066" lon="9.197142"><ele>128</ele></trkpt>
+   <trkpt lat="45.500515" lon="9.19706"><ele>128</ele></trkpt>
+   <trkpt lat="45.50047" lon="9.197035"><ele>128</ele></trkpt>
+   <trkpt lat="45.499502" lon="9.196487"><ele>127.75</ele></trkpt>
+   <trkpt lat="45.499424" lon="9.196443"><ele>127.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

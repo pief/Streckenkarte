@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 44 filtered ascend = 0 plain-ascend = 0 cost=88 energy=0.0kwh time=4s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Ospedale Maggiore Weiche Südost-Südwest - Ospedale Maggiore (Steig Südost-Südwest)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/45.50875/9.19063/standard&amp;lonlats=9.189978,45.50886;9.190491,45.508734&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.508857" lon="9.189976"><ele>132</ele></trkpt>
+   <trkpt lat="45.508844" lon="9.190032"><ele>132</ele></trkpt>
+   <trkpt lat="45.508825" lon="9.190113"><ele>132</ele></trkpt>
+   <trkpt lat="45.508734" lon="9.19049"><ele>132</ele></trkpt>
+   <trkpt lat="45.508733" lon="9.19049"><ele>132</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
