@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 242 filtered ascend = 0 plain-ascend = 0 cost=484 energy=0.0kwh time=19s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Piazza Emilia (Steig Süd-West) - Viale Umbria/Piazza Cappelli (Steig West)</name>
+  <link href="https://brouter.damsy.net/latest/#map=21/45.45940/9.21761/standard&amp;lonlats=9.217388,45.461607;9.217411,45.459423&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.461606" lon="9.217384"><ele>114.75</ele></trkpt>
+   <trkpt lat="45.460639" lon="9.217395"><ele>114.25</ele></trkpt>
+   <trkpt lat="45.459621" lon="9.217405"><ele>114</ele></trkpt>
+   <trkpt lat="45.459422" lon="9.217406"><ele>114</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

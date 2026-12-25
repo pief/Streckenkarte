@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 86 filtered ascend = 0 plain-ascend = 0 cost=172 energy=0.0kwh time=7s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Piazza Emilia (Steig Süd-Ost) - Abzweig Piazza Emilia Weiche Nord</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.46226/9.21731/standard&amp;lonlats=9.217435,45.461605;9.217032,45.462222&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.461604" lon="9.217429"><ele>115</ele></trkpt>
+   <trkpt lat="45.46195" lon="9.217423"><ele>115</ele></trkpt>
+   <trkpt lat="45.462002" lon="9.217416"><ele>115</ele></trkpt>
+   <trkpt lat="45.462048" lon="9.217395"><ele>115</ele></trkpt>
+   <trkpt lat="45.462056" lon="9.21739"><ele>115</ele></trkpt>
+   <trkpt lat="45.462103" lon="9.217354"><ele>115</ele></trkpt>
+   <trkpt lat="45.462161" lon="9.217278"><ele>115</ele></trkpt>
+   <trkpt lat="45.462181" lon="9.21724"><ele>115</ele></trkpt>
+   <trkpt lat="45.462196" lon="9.217204"><ele>115</ele></trkpt>
+   <trkpt lat="45.462211" lon="9.217154"><ele>115</ele></trkpt>
+   <trkpt lat="45.462221" lon="9.217086"><ele>115</ele></trkpt>
+   <trkpt lat="45.462225" lon="9.217039"><ele>115</ele></trkpt>
+   <trkpt lat="45.462225" lon="9.217032"><ele>115</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

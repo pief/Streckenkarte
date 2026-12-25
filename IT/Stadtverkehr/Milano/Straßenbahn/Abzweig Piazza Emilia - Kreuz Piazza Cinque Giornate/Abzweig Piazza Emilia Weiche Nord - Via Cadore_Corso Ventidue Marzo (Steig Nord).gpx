@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 164 filtered ascend = 0 plain-ascend = 0 cost=328 energy=0.0kwh time=13s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Abzweig Piazza Emilia Weiche Nord - Via Cadore/Corso Ventidue Marzo (Steig Nord)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.46225/9.21577/standard&amp;lonlats=9.217032,45.462222;9.214948,45.462238&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.462225" lon="9.217032"><ele>115</ele></trkpt>
+   <trkpt lat="45.462229" lon="9.216117"><ele>115</ele></trkpt>
+   <trkpt lat="45.462238" lon="9.215072"><ele>115</ele></trkpt>
+   <trkpt lat="45.462238" lon="9.214948"><ele>115</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
