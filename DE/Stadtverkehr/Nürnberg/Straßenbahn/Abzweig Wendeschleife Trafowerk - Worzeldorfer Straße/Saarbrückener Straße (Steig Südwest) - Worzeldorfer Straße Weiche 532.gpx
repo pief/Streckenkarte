@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 414 filtered ascend = 3 plain-ascend = 3 cost=828 energy=0.0kwh time=33s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Saarbrückener Straße (Steig Südwest) - Worzeldorfer Straße Weiche 532</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/49.40693/11.09466/standard&amp;lonlats=11.088236,49.405762;11.093556,49.406748&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.405762" lon="11.088236"><ele>323.75</ele></trkpt>
+   <trkpt lat="49.40576" lon="11.088249"><ele>323.75</ele></trkpt>
+   <trkpt lat="49.405712" lon="11.088553"><ele>324</ele></trkpt>
+   <trkpt lat="49.405704" lon="11.088606"><ele>324</ele></trkpt>
+   <trkpt lat="49.405688" lon="11.088925"><ele>324</ele></trkpt>
+   <trkpt lat="49.405695" lon="11.089251"><ele>324</ele></trkpt>
+   <trkpt lat="49.405711" lon="11.089402"><ele>324.25</ele></trkpt>
+   <trkpt lat="49.405765" lon="11.089751"><ele>325</ele></trkpt>
+   <trkpt lat="49.405895" lon="11.090431"><ele>325</ele></trkpt>
+   <trkpt lat="49.406265" lon="11.092256"><ele>327</ele></trkpt>
+   <trkpt lat="49.406378" lon="11.092816"><ele>327</ele></trkpt>
+   <trkpt lat="49.4064" lon="11.092919"><ele>326.75</ele></trkpt>
+   <trkpt lat="49.406463" lon="11.093096"><ele>326.75</ele></trkpt>
+   <trkpt lat="49.406505" lon="11.093172"><ele>326.75</ele></trkpt>
+   <trkpt lat="49.40655" lon="11.093243"><ele>326.75</ele></trkpt>
+   <trkpt lat="49.406697" lon="11.093478"><ele>326.75</ele></trkpt>
+   <trkpt lat="49.406746" lon="11.093556"><ele>326.5</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

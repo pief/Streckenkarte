@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 79 filtered ascend = 0 plain-ascend = 1 cost=158 energy=0.0kwh time=6s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Worzeldorfer Straße Weiche 532 - Worzeldorfer Straße (Steig Südost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/49.40687/11.09493/standard&amp;lonlats=11.093556,49.406748;11.094558,49.406989&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.406746" lon="11.093556"><ele>326.5</ele></trkpt>
+   <trkpt lat="49.406747" lon="11.093558"><ele>326.5</ele></trkpt>
+   <trkpt lat="49.406799" lon="11.093671"><ele>326.5</ele></trkpt>
+   <trkpt lat="49.406826" lon="11.093754"><ele>326.5</ele></trkpt>
+   <trkpt lat="49.406876" lon="11.093985"><ele>327</ele></trkpt>
+   <trkpt lat="49.40699" lon="11.094556"><ele>327</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

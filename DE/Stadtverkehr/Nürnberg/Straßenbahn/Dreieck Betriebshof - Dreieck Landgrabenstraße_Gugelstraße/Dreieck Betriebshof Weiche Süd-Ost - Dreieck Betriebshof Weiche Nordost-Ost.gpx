@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 93 filtered ascend = 1 plain-ascend = 1 cost=188 energy=0.0kwh time=7s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Betriebshof Weiche Süd-Ost - Dreieck Betriebshof Weiche Nordost-Ost</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/49.42647/11.08635/standard&amp;lonlats=11.085773,49.425508;11.086282,49.426257&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.425506" lon="11.085773"><ele>325.5</ele></trkpt>
+   <trkpt lat="49.425508" lon="11.085774"><ele>325.5</ele></trkpt>
+   <trkpt lat="49.425776" lon="11.085872"><ele>325.5</ele></trkpt>
+   <trkpt lat="49.42588" lon="11.085921"><ele>325.5</ele></trkpt>
+   <trkpt lat="49.425987" lon="11.086005"><ele>326</ele></trkpt>
+   <trkpt lat="49.426145" lon="11.086157"><ele>325.75</ele></trkpt>
+   <trkpt lat="49.426256" lon="11.086282"><ele>326.5</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

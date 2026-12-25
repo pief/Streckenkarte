@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 211 filtered ascend = 2 plain-ascend = 2 cost=422 energy=0.0kwh time=17s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Schuckertstraße (Steig Südwest) - Siemensstraße (Steig Südwest)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/49.43275/11.07854/standard&amp;lonlats=11.076518,49.434159;11.0785,49.432777&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.434159" lon="11.076519"><ele>312</ele></trkpt>
+   <trkpt lat="49.433154" lon="11.077871"><ele>313</ele></trkpt>
+   <trkpt lat="49.433002" lon="11.078091"><ele>313</ele></trkpt>
+   <trkpt lat="49.432853" lon="11.078366"><ele>313.5</ele></trkpt>
+   <trkpt lat="49.432776" lon="11.078499"><ele>314</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

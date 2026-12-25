@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 186 filtered ascend = 5 plain-ascend = 5 cost=372 energy=0.0kwh time=15s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Trafowerk (Steig Ost) - Dreieck Betriebshof Weiche Süd-Ost</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/49.42577/11.08626/standard&amp;lonlats=11.085346,49.423866;11.085773,49.425508&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.423865" lon="11.085345"><ele>323</ele></trkpt>
+   <trkpt lat="49.424498" lon="11.085521"><ele>323.75</ele></trkpt>
+   <trkpt lat="49.42509" lon="11.085667"><ele>326.75</ele></trkpt>
+   <trkpt lat="49.425318" lon="11.085723"><ele>328</ele></trkpt>
+   <trkpt lat="49.425378" lon="11.085739"/>
+   <trkpt lat="49.425506" lon="11.085773"/>
+  </trkseg>
+ </trk>
+</gpx>
