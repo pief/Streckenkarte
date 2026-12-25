@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 63 filtered ascend = 0 plain-ascend = 0 cost=128 energy=0.0kwh time=5s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Rennweg Weiche 390 - Dreieck Rennweg Weiche 388</name>
+  <link href="https://brouter.damsy.net/latest/#map=18/49.46168/11.09375/standard&amp;lonlats=11.092733,49.461747;11.091939,49.461608&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.461746" lon="11.092734"><ele>319</ele></trkpt>
+   <trkpt lat="49.461702" lon="11.092689"><ele>319</ele></trkpt>
+   <trkpt lat="49.461669" lon="11.092637"><ele>319</ele></trkpt>
+   <trkpt lat="49.461646" lon="11.092578"><ele>319</ele></trkpt>
+   <trkpt lat="49.461619" lon="11.092471"><ele>319</ele></trkpt>
+   <trkpt lat="49.461612" lon="11.092342"><ele>319</ele></trkpt>
+   <trkpt lat="49.461605" lon="11.092136"><ele>319</ele></trkpt>
+   <trkpt lat="49.461599" lon="11.091945"><ele>319</ele></trkpt>
+   <trkpt lat="49.461598" lon="11.091938"><ele>319</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
