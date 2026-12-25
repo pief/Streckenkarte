@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 12 filtered ascend = 0 plain-ascend = 0 cost=24 energy=0.0kwh time=1s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Scharrerstraße (Steig Scharrerstraße) - Abzweig Scharrerstraße Weiche 450</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/49.44262/11.10518/standard&amp;lonlats=11.104167,49.442578;11.104263,49.442672&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.442577" lon="11.104166"><ele>311</ele></trkpt>
+   <trkpt lat="49.442582" lon="11.104172"><ele>311</ele></trkpt>
+   <trkpt lat="49.442628" lon="11.10422"><ele>311</ele></trkpt>
+   <trkpt lat="49.442653" lon="11.104246"><ele>311.25</ele></trkpt>
+   <trkpt lat="49.442662" lon="11.104256"><ele>311.25</ele></trkpt>
+   <trkpt lat="49.442671" lon="11.104265"><ele>311.25</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
