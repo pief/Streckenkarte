@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 50 filtered ascend = 0 plain-ascend = 0 cost=100 energy=0.0kwh time=4s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Allersberger Unterführung Weiche Ost-Nord - Dreieck Allersberger Unterführung Weiche Süd-West</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/49.44711/11.08547/standard&amp;lonlats=11.085306,49.447275;11.084929,49.446993&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.447276" lon="11.085304"><ele>309</ele></trkpt>
+   <trkpt lat="49.447276" lon="11.085173"><ele>309</ele></trkpt>
+   <trkpt lat="49.447266" lon="11.085125"><ele>309</ele></trkpt>
+   <trkpt lat="49.447256" lon="11.085093"><ele>308.75</ele></trkpt>
+   <trkpt lat="49.447232" lon="11.085032"><ele>309</ele></trkpt>
+   <trkpt lat="49.447171" lon="11.084958"><ele>308.75</ele></trkpt>
+   <trkpt lat="49.447161" lon="11.084951"><ele>308.75</ele></trkpt>
+   <trkpt lat="49.447119" lon="11.084923"><ele>308.75</ele></trkpt>
+   <trkpt lat="49.44708" lon="11.084914"><ele>308.75</ele></trkpt>
+   <trkpt lat="49.447033" lon="11.084922"><ele>308.75</ele></trkpt>
+   <trkpt lat="49.446998" lon="11.084927"><ele>308.75</ele></trkpt>
+   <trkpt lat="49.446993" lon="11.084929"><ele>308.5</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
