@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 29 filtered ascend = 0 plain-ascend = 0 cost=58 energy=0.0kwh time=2s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Via Alberico Albricci Weiche Süd-West - Abzweig Missori Weiche West</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/45.46094/9.18860/standard&amp;lonlats=9.188429,45.461078;9.188355,45.46082&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.461077" lon="9.188428"><ele>118.5</ele></trkpt>
+   <trkpt lat="45.461024" lon="9.188414"><ele>118.5</ele></trkpt>
+   <trkpt lat="45.460818" lon="9.188357"><ele>118</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

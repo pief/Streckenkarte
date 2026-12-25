@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 66 filtered ascend = 0 plain-ascend = 1 cost=132 energy=0.0kwh time=5s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Crocetta M3 (Steig Ost-Nordwest) - Abzweig Crocetta Weiche Nordost</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/45.45627/9.19573/standard&amp;lonlats=9.196048,45.456126;9.195358,45.456381&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.456126" lon="9.196046"><ele>115</ele></trkpt>
+   <trkpt lat="45.456119" lon="9.195998"><ele>115</ele></trkpt>
+   <trkpt lat="45.456114" lon="9.195928"><ele>115</ele></trkpt>
+   <trkpt lat="45.456117" lon="9.195881"><ele>115</ele></trkpt>
+   <trkpt lat="45.456126" lon="9.195833"><ele>115</ele></trkpt>
+   <trkpt lat="45.456153" lon="9.195759"><ele>114.75</ele></trkpt>
+   <trkpt lat="45.456227" lon="9.195627"><ele>115</ele></trkpt>
+   <trkpt lat="45.456377" lon="9.195359"><ele>115</ele></trkpt>
+   <trkpt lat="45.456378" lon="9.195355"><ele>115.5</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
