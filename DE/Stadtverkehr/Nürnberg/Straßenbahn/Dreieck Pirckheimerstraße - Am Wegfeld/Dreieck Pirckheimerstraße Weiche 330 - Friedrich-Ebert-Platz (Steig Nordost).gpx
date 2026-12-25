@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 148 filtered ascend = 0 plain-ascend = 0 cost=296 energy=0.0kwh time=12s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Pirckheimerstraße Weiche 330 - Friedrich-Ebert-Platz (Steig Nordost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=18/49.46205/11.07148/standard&amp;lonlats=11.072293,49.461044;11.071652,49.462313&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.461044" lon="11.072294"><ele>318.25</ele></trkpt>
+   <trkpt lat="49.461075" lon="11.072281"><ele>318.25</ele></trkpt>
+   <trkpt lat="49.461421" lon="11.072137"><ele>318</ele></trkpt>
+   <trkpt lat="49.461642" lon="11.072052"><ele>318</ele></trkpt>
+   <trkpt lat="49.461772" lon="11.071983"><ele>318</ele></trkpt>
+   <trkpt lat="49.461912" lon="11.071908"><ele>318</ele></trkpt>
+   <trkpt lat="49.462189" lon="11.071727"><ele>317.75</ele></trkpt>
+   <trkpt lat="49.462313" lon="11.071652"><ele>317.25</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

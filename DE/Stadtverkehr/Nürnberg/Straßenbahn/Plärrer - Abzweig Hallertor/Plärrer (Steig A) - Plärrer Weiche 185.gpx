@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 5 filtered ascend = 0 plain-ascend = 0 cost=10 energy=0.0kwh time= -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Plärrer (Steig A) - Plärrer Weiche 185</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/49.44840/11.06511/standard&amp;lonlats=11.065053,49.448212;11.064983,49.44823&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.448212" lon="11.065053"><ele>307.5</ele></trkpt>
+   <trkpt lat="49.448229" lon="11.064982"><ele>307.5</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
