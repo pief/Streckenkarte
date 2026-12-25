@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 4 filtered ascend = 0 plain-ascend = 0 cost=8 energy=0.0kwh time= -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Kreuz Piazza Cinque Giornate Weiche Von-West-und-Süd - Kreuz Piazza Cinque Giornate Weiche Nach-Nord-und-Ost</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/45.46220/9.20781/standard&amp;lonlats=9.207652,45.462003;9.207645,45.462042&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.462003" lon="9.207652"><ele>116.5</ele></trkpt>
+   <trkpt lat="45.462025" lon="9.207648"><ele>116.5</ele></trkpt>
+   <trkpt lat="45.462042" lon="9.207646"><ele>116.5</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 380 filtered ascend = 0 plain-ascend = 0 cost=760 energy=0.0kwh time=30s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Crocetta M3 (Steig Ost-Südost) - Via Lamarmora (Steig Südost)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.45668/9.20012/standard&amp;lonlats=9.19651,45.456178;9.201238,45.456933&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.456178" lon="9.196508"><ele>115</ele></trkpt>
+   <trkpt lat="45.456179" lon="9.196513"><ele>115</ele></trkpt>
+   <trkpt lat="45.456338" lon="9.19751"><ele>114</ele></trkpt>
+   <trkpt lat="45.456595" lon="9.199113"><ele>115</ele></trkpt>
+   <trkpt lat="45.456608" lon="9.199196"><ele>115</ele></trkpt>
+   <trkpt lat="45.45662" lon="9.199274"><ele>115</ele></trkpt>
+   <trkpt lat="45.45687" lon="9.200843"><ele>115</ele></trkpt>
+   <trkpt lat="45.45691" lon="9.201094"><ele>115</ele></trkpt>
+   <trkpt lat="45.456932" lon="9.201237"><ele>115</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
