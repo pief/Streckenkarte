@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 6 filtered ascend = 0 plain-ascend = 0 cost=12 energy=0.0kwh time= -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Duomo M1 M3 (Steig Via Orefici Südwest) - Abzweig Via Torino Weiche Südwest</name>
+  <link href="https://brouter.damsy.net/latest/#map=21/45.46390/9.18818/standard&amp;lonlats=9.188029,45.463967;9.188088,45.463929&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.463967" lon="9.188029"><ele>121</ele></trkpt>
+   <trkpt lat="45.463962" lon="9.188038"><ele>121</ele></trkpt>
+   <trkpt lat="45.463954" lon="9.188049"><ele>121</ele></trkpt>
+   <trkpt lat="45.463929" lon="9.188088"><ele>121</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

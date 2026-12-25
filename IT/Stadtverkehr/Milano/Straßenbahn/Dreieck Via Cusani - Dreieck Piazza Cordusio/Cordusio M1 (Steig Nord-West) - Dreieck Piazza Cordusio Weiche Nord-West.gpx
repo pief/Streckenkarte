@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 45 filtered ascend = 0 plain-ascend = 0 cost=90 energy=0.0kwh time=4s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Cordusio M1 (Steig Nord-West) - Dreieck Piazza Cordusio Weiche Nord-West</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.46562/9.18683/standard&amp;lonlats=9.18622,45.466174;9.186373,45.465792&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.466174" lon="9.18622"><ele>120.5</ele></trkpt>
+   <trkpt lat="45.466065" lon="9.186265"><ele>120.75</ele></trkpt>
+   <trkpt lat="45.465792" lon="9.186376"><ele>120.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

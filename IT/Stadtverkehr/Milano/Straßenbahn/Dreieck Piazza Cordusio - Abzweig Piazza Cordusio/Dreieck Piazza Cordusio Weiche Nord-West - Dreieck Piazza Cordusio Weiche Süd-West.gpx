@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 31 filtered ascend = 0 plain-ascend = 0 cost=62 energy=0.0kwh time=2s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Piazza Cordusio Weiche Nord-West - Dreieck Piazza Cordusio Weiche Süd-West</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.46559/9.18701/standard&amp;lonlats=9.186373,45.465792;9.186431,45.46553&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.465792" lon="9.186376"><ele>120.75</ele></trkpt>
+   <trkpt lat="45.465789" lon="9.186378"><ele>120.75</ele></trkpt>
+   <trkpt lat="45.465715" lon="9.186407"><ele>121</ele></trkpt>
+   <trkpt lat="45.465621" lon="9.18644"><ele>121</ele></trkpt>
+   <trkpt lat="45.465529" lon="9.186432"><ele>121</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

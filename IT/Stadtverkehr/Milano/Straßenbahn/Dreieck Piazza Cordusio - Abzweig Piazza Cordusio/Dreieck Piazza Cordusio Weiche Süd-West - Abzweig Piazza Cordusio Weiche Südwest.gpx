@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 51 filtered ascend = 0 plain-ascend = 0 cost=104 energy=0.0kwh time=4s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Dreieck Piazza Cordusio Weiche Süd-West - Abzweig Piazza Cordusio Weiche Südwest</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/45.46502/9.18673/standard&amp;lonlats=9.186431,45.46553;9.186389,45.465111&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="45.465529" lon="9.186432"><ele>121</ele></trkpt>
+   <trkpt lat="45.465519" lon="9.186423"><ele>121</ele></trkpt>
+   <trkpt lat="45.465505" lon="9.186412"><ele>121</ele></trkpt>
+   <trkpt lat="45.465328" lon="9.186305"><ele>121</ele></trkpt>
+   <trkpt lat="45.465255" lon="9.186295"><ele>121</ele></trkpt>
+   <trkpt lat="45.46522" lon="9.186301"><ele>121</ele></trkpt>
+   <trkpt lat="45.465185" lon="9.186318"><ele>121</ele></trkpt>
+   <trkpt lat="45.465112" lon="9.186388"><ele>121</ele></trkpt>
+   <trkpt lat="45.465111" lon="9.186389"><ele>120.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
