@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 40 filtered ascend = 0 plain-ascend = 0 cost=82 energy=0.0kwh time=3s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Herrnhütte (Gleis 1) - Abzweig Wendeanlage Nordostbahnhof Weiche Nordost-Nordwest</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/49.47807/11.10988/standard&amp;lonlats=11.109484,49.478215;11.109138,49.477946">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.478215" lon="11.109483"/>
+   <trkpt lat="49.477946" lon="11.109141"/>
+   <trkpt lat="49.477944" lon="11.109139"/>
+  </trkseg>
+ </trk>
+</gpx>

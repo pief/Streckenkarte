@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 106 filtered ascend = 0 plain-ascend = 0 cost=212 energy=0.0kwh time=8s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Abzweig Wendeanlage Ziegelstein Weiche West - Ziegelstein (Gleis 1)</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/49.48474/11.10554/standard&amp;lonlats=11.104847,49.485615;11.105339,49.484728">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.485614" lon="11.104846"/>
+   <trkpt lat="49.485505" lon="11.104905"/>
+   <trkpt lat="49.485042" lon="11.105152"/>
+   <trkpt lat="49.484759" lon="11.105328"/>
+   <trkpt lat="49.48473" lon="11.105349"/>
+  </trkseg>
+ </trk>
+</gpx>
