@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 74 filtered ascend = 0 plain-ascend = 0 cost=148 energy=0.0kwh time=6s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Üst Opernhaus Weiche Ost-Nordwest - Üst Opernhaus Weiche West-Nordost</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/49.44725/11.07175/standard&amp;lonlats=11.072596,49.447088;11.071594,49.447149">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.447088" lon="11.072596"/>
+   <trkpt lat="49.447147" lon="11.071595"/>
+   <trkpt lat="49.447147" lon="11.071593"/>
+  </trkseg>
+ </trk>
+</gpx>
