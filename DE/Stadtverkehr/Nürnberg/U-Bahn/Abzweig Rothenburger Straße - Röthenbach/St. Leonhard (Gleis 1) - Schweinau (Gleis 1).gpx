@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 516 filtered ascend = 0 plain-ascend = 0 cost=1032 energy=0.0kwh time=41s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>St. Leonhard (Gleis 1) - Schweinau (Gleis 1)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/49.43421/11.04823/standard&amp;lonlats=11.049772,49.438478;11.048038,49.433999">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.438476" lon="11.049779"/>
+   <trkpt lat="49.438401" lon="11.049759"/>
+   <trkpt lat="49.435602" lon="11.048983"/>
+   <trkpt lat="49.435353" lon="11.048885"/>
+   <trkpt lat="49.435099" lon="11.048773"/>
+   <trkpt lat="49.434862" lon="11.048656"/>
+   <trkpt lat="49.434654" lon="11.04853"/>
+   <trkpt lat="49.434299" lon="11.048253"/>
+   <trkpt lat="49.434015" lon="11.048043"/>
+   <trkpt lat="49.434" lon="11.04803"/>
+  </trkseg>
+ </trk>
+</gpx>
