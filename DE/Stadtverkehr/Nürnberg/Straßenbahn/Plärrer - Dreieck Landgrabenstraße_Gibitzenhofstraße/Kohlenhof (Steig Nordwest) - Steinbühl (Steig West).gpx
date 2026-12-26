@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 248 filtered ascend = 0 plain-ascend = 0 cost=496 energy=0.0kwh time=20s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Kohlenhof (Steig Nordwest) - Steinbühl (Steig West)</name>
+  <link href="https://brouter.damsy.net/latest/#map=18/49.44472/11.06909/standard&amp;lonlats=11.068707,49.445068;11.06829,49.442867">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.445066" lon="11.06871"><ele>307</ele></trkpt>
+   <trkpt lat="49.444873" lon="11.068643"><ele>307</ele></trkpt>
+   <trkpt lat="49.444807" lon="11.068614"><ele>307</ele></trkpt>
+   <trkpt lat="49.444515" lon="11.068488"><ele>307.25</ele></trkpt>
+   <trkpt lat="49.444469" lon="11.068474"><ele>307.25</ele></trkpt>
+   <trkpt lat="49.444352" lon="11.068456"><ele>307.25</ele></trkpt>
+   <trkpt lat="49.443749" lon="11.068376"><ele>306.25</ele></trkpt>
+   <trkpt lat="49.443617" lon="11.068358"><ele>306</ele></trkpt>
+   <trkpt lat="49.442972" lon="11.068303"><ele>304.75</ele></trkpt>
+   <trkpt lat="49.442865" lon="11.06829"><ele>305.75</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

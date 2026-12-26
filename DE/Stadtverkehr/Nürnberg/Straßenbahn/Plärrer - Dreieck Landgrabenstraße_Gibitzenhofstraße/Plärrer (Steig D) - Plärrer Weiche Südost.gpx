@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 65 filtered ascend = 0 plain-ascend = 1 cost=130 energy=0.0kwh time=5s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>Plärrer (Steig D) - Plärrer Weiche Südost</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/49.44799/11.06630/standard&amp;lonlats=11.065236,49.448016;11.066086,49.447887">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="49.448014" lon="11.065235"><ele>307.25</ele></trkpt>
+   <trkpt lat="49.448013" lon="11.06524"><ele>307.5</ele></trkpt>
+   <trkpt lat="49.448002" lon="11.065288"><ele>307.75</ele></trkpt>
+   <trkpt lat="49.447967" lon="11.065459"><ele>307.75</ele></trkpt>
+   <trkpt lat="49.447943" lon="11.065628"><ele>308</ele></trkpt>
+   <trkpt lat="49.447904" lon="11.065998"><ele>308</ele></trkpt>
+   <trkpt lat="49.447888" lon="11.066081"><ele>308</ele></trkpt>
+   <trkpt lat="49.447886" lon="11.066085"><ele>308</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
