@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 308 filtered ascend = 0 plain-ascend = -1 cost=309 energy=0.0kwh time=25s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>MLN4 Penzance (Gleis 2) - Penzance Weiche 47</name>
+  <link href="https://brouter.damsy.net/latest/#map=20/50.12404/-5.53004/standard&amp;lonlats=-5.532665,50.121889;-5.530038,50.124089&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="50.121887" lon="-5.532664"><ele>6.5</ele></trkpt>
+   <trkpt lat="50.122002" lon="-5.532546"><ele>6.5</ele></trkpt>
+   <trkpt lat="50.122454" lon="-5.532076"><ele>4.5</ele></trkpt>
+   <trkpt lat="50.122962" lon="-5.531495"><ele>4.5</ele></trkpt>
+   <trkpt lat="50.123486" lon="-5.530873"><ele>5</ele></trkpt>
+   <trkpt lat="50.123726" lon="-5.53056"><ele>5.75</ele></trkpt>
+   <trkpt lat="50.123835" lon="-5.530411"><ele>5.5</ele></trkpt>
+   <trkpt lat="50.124087" lon="-5.530036"><ele>5</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>

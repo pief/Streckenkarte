@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- track-length = 180 filtered ascend = 0 plain-ascend = 0 cost=180 energy=0.0kwh time=14s -->
+<gpx 
+ xmlns="http://www.topografix.com/GPX/1/1" 
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+ xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd" 
+ version="1.1" 
+ creator="BRouter-Web 99.71.0">
+ <trk>
+  <name>MLN4 St Erth Weiche 55A - St Erth (Gleis 2)</name>
+  <link href="https://brouter.damsy.net/latest/#map=19/50.17040/-5.44384/standard&amp;lonlats=-5.445317,50.169876;-5.443308,50.170862&amp;profile=rail">
+   <text>BRouter-Web</text>
+  </link>
+  <trkseg>
+   <trkpt lat="50.169875" lon="-5.445316"><ele>16.75</ele></trkpt>
+   <trkpt lat="50.169882" lon="-5.445305"><ele>16.5</ele></trkpt>
+   <trkpt lat="50.169984" lon="-5.44513"><ele>16.5</ele></trkpt>
+   <trkpt lat="50.169998" lon="-5.445103"><ele>16.75</ele></trkpt>
+   <trkpt lat="50.170298" lon="-5.44454"><ele>17</ele></trkpt>
+   <trkpt lat="50.170581" lon="-5.443933"><ele>16.75</ele></trkpt>
+   <trkpt lat="50.170781" lon="-5.443501"><ele>16.5</ele></trkpt>
+   <trkpt lat="50.170861" lon="-5.443309"><ele>16.25</ele></trkpt>
+  </trkseg>
+ </trk>
+</gpx>
